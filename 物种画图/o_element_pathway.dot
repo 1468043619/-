@@ -1,0 +1,90 @@
+digraph reaction_paths {
+center=1;
+O [ fontname="Helvetica", label="s1"];
+OH [ fontname="Helvetica", label="s2"];
+H2O [ fontname="Helvetica", label="s3"];
+HO2 [ fontname="Helvetica", label="s4"];
+H2O2 [ fontname="Helvetica", label="s5"];
+O2 [ fontname="Helvetica", label="s6"];
+NO [ fontname="Helvetica", label="s7"];
+N2O [ fontname="Helvetica", label="s8"];
+NO2 [ fontname="Helvetica", label="s9"];
+HNO [ fontname="Helvetica", label="s10"];
+HON [ fontname="Helvetica", label="s11"];
+HONO [ fontname="Helvetica", label="s12"];
+H2NO [ fontname="Helvetica", label="s13"];
+HNOH [ fontname="Helvetica", label="s14"];
+NH2OH [ fontname="Helvetica", label="s15"];
+HNO2 [ fontname="Helvetica", label="s16"];
+HONO2 [ fontname="Helvetica", label="s17"];
+NO3 [ fontname="Helvetica", label="s18"];
+O3 [ fontname="Helvetica", label="s19"];
+"O2(v1)" [ fontname="Helvetica", label="s20"];
+"O2(v2)" [ fontname="Helvetica", label="s21"];
+"O2(v3)" [ fontname="Helvetica", label="s22"];
+"O2(v4)" [ fontname="Helvetica", label="s23"];
+"O2(A1)" [ fontname="Helvetica", label="s24"];
+"O2(B1)" [ fontname="Helvetica", label="s25"];
+O2* [ fontname="Helvetica", label="s26"];
+"O(1D)" [ fontname="Helvetica", label="s27"];
+"O(1S)" [ fontname="Helvetica", label="s28"];
+O2^+ [ fontname="Helvetica", label="s29"];
+O4^+ [ fontname="Helvetica", label="s30"];
+H2O^+ [ fontname="Helvetica", label="s31"];
+H3O^+ [ fontname="Helvetica", label="s32"];
+O^- [ fontname="Helvetica", label="s33"];
+O2^- [ fontname="Helvetica", label="s34"];
+O4^- [ fontname="Helvetica", label="s35"];
+OH^- [ fontname="Helvetica", label="s36"];
+O -> OH[fontname="Helvetica", penwidth=2.00, arrowsize=1.00, color="0.7, 0.155, 0.9", label="10.31909"]
+OH -> H2O[fontname="Helvetica", penwidth=5.95, arrowsize=2.97, color="0.7, 1.487, 0.9", label="99.12496"]
+HO2 -> O2[fontname="Helvetica", penwidth=4.64, arrowsize=2.32, color="0.7, 1.159, 0.9", label="77.26639"]
+HO2 -> OH[fontname="Helvetica", penwidth=2.00, arrowsize=1.00, color="0.7, 0.383, 0.9", label="25.56647"]
+O -> O2[fontname="Helvetica", penwidth=2.00, arrowsize=1.00, color="0.7, 0.082, 0.9", label="5.49395"]
+HO2 -> H2O[fontname="Helvetica", penwidth=2.00, arrowsize=1.00, color="0.7, 0.023, 0.9", label="1.55758"]
+OH -> O2[fontname="Helvetica", penwidth=2.00, arrowsize=1.00, color="0.7, 0.006, 0.9", label="0.43139"]
+O -> HNO[fontname="Helvetica", penwidth=2.00, arrowsize=1.00, color="0.7, 0.077, 0.9", label="5.12365"]
+HO2 -> H2NO[fontname="Helvetica", penwidth=2.00, arrowsize=1.00, color="0.7, 0.099, 0.9", label="6.60000"]
+HO2 -> HNO[fontname="Helvetica", penwidth=2.00, arrowsize=1.00, color="0.7, 0.019, 0.9", label="1.26754"]
+HNO -> NO[fontname="Helvetica", penwidth=5.66, arrowsize=2.83, color="0.7, 1.416, 0.9", label="94.41361"]
+NO -> H2O[fontname="Helvetica", penwidth=2.00, arrowsize=1.00, color="0.7, 0.436, 0.9", label="29.07923"]
+NO -> OH[fontname="Helvetica", penwidth=2.00, arrowsize=1.00, color="0.7, 0.463, 0.9", label="30.86713"]
+HONO -> NO2[fontname="Helvetica", penwidth=5.63, arrowsize=2.82, color="0.7, 1.408, 0.9", label="93.83856"]
+HNO2 -> NO2[fontname="Helvetica", penwidth=5.98, arrowsize=2.99, color="0.7, 1.494, 0.9", label="99.61663"]
+NO2 -> H2NO[fontname="Helvetica", penwidth=4.35, arrowsize=2.17, color="0.7, 1.087, 0.9", label="72.44485"]
+NO2 -> NO[fontname="Helvetica", penwidth=4.73, arrowsize=2.37, color="0.7, 1.183, 0.9", label="78.89483"]
+NO2 -> H2O[fontname="Helvetica", penwidth=2.00, arrowsize=1.00, color="0.7, 0.285, 0.9", label="18.99854"]
+NO2 -> N2O[fontname="Helvetica", penwidth=2.00, arrowsize=1.00, color="0.7, 0.298, 0.9", label="19.87612"]
+O -> NO[fontname="Helvetica", penwidth=2.00, arrowsize=1.00, color="0.7, 0.134, 0.9", label="8.96631"]
+OH -> HNO[fontname="Helvetica", penwidth=2.00, arrowsize=1.00, color="0.7, 0.007, 0.9", label="0.49025"]
+O2 -> NO[fontname="Helvetica", penwidth=2.00, arrowsize=1.00, color="0.7, 0.490, 0.9", label="32.65366"]
+O2 -> OH[fontname="Helvetica", penwidth=2.00, arrowsize=1.00, color="0.7, 0.488, 0.9", label="32.55811"]
+NO -> N2O[fontname="Helvetica", penwidth=2.00, arrowsize=1.00, color="0.7, 0.258, 0.9", label="17.20087"]
+NO2 -> OH[fontname="Helvetica", penwidth=2.00, arrowsize=1.00, color="0.7, 0.028, 0.9", label="1.87909"]
+NO2 -> HNO[fontname="Helvetica", penwidth=2.00, arrowsize=1.00, color="0.7, 0.019, 0.9", label="1.26285"]
+O2 -> O[fontname="Helvetica", penwidth=2.00, arrowsize=1.00, color="0.7, 0.001, 0.9", label="0.09556"]
+NO -> O[fontname="Helvetica", penwidth=2.00, arrowsize=1.00, color="0.7, 0.021, 0.9", label="1.41382"]
+O2 -> HO2[fontname="Helvetica", penwidth=2.00, arrowsize=1.00, color="0.7, 0.028, 0.9", label="1.85187"]
+H2NO -> OH[fontname="Helvetica", penwidth=2.00, arrowsize=1.00, color="0.7, 0.004, 0.9", label="0.25460"]
+H2NO -> H2O[fontname="Helvetica", penwidth=2.00, arrowsize=1.00, color="0.7, 0.019, 0.9", label="1.24600"]
+H2NO -> HNO[fontname="Helvetica", penwidth=2.00, arrowsize=1.00, color="0.7, 0.035, 0.9", label="2.30663"]
+H2NO -> H2O2[fontname="Helvetica", penwidth=2.00, arrowsize=1.00, color="0.7, 0.006, 0.9", label="0.39834"]
+HO2 -> H2O2[fontname="Helvetica", penwidth=2.00, arrowsize=1.00, color="0.7, 0.005, 0.9", label="0.32091"]
+HNOH -> HNO[fontname="Helvetica", penwidth=2.00, arrowsize=1.00, color="0.7, 0.374, 0.9", label="24.93775"]
+HNOH -> OH[fontname="Helvetica", penwidth=2.00, arrowsize=1.00, color="0.7, 0.374, 0.9", label="24.93775"]
+HNO -> OH[fontname="Helvetica", penwidth=2.81, arrowsize=1.40, color="0.7, 0.702, 0.9", label="46.82789"]
+HO2 -> NO2[fontname="Helvetica", penwidth=2.00, arrowsize=1.00, color="0.7, 0.207, 0.9", label="13.78125"]
+NO -> NO2[fontname="Helvetica", penwidth=2.00, arrowsize=1.00, color="0.7, 0.471, 0.9", label="31.41847"]
+NO2 -> O2[fontname="Helvetica", penwidth=2.00, arrowsize=1.00, color="0.7, 0.063, 0.9", label="4.18561"]
+HNOH -> H2O[fontname="Helvetica", penwidth=3.98, arrowsize=1.99, color="0.7, 0.996, 0.9", label="66.36748"]
+O -> H2O[fontname="Helvetica", penwidth=2.00, arrowsize=1.00, color="0.7, 0.034, 0.9", label="2.29892"]
+O2 -> NO2[fontname="Helvetica", penwidth=2.00, arrowsize=1.00, color="0.7, 0.003, 0.9", label="0.17988"]
+O3 -> O2[fontname="Helvetica", penwidth=5.86, arrowsize=2.93, color="0.7, 1.464, 0.9", label="97.58538"]
+O3 -> OH[fontname="Helvetica", penwidth=2.00, arrowsize=1.00, color="0.7, 0.458, 0.9", label="30.55268"]
+O3 -> HO2[fontname="Helvetica", penwidth=2.00, arrowsize=1.00, color="0.7, 0.010, 0.9", label="0.66207"]
+O3 -> O[fontname="Helvetica", penwidth=2.00, arrowsize=1.00, color="0.7, 0.010, 0.9", label="0.66207"]
+NO -> O2[fontname="Helvetica", penwidth=2.00, arrowsize=1.00, color="0.7, 0.145, 0.9", label="9.67507"]
+O3 -> NO2[fontname="Helvetica", penwidth=4.02, arrowsize=2.01, color="0.7, 1.005, 0.9", label="67.03270"]
+ label = "Scale = 0.5\l Reaction path analysis for element: O";
+fontname = "Helvetica";
+}

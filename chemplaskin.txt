@@ -1,0 +1,78 @@
+#include "cantera/kinetics/ReactionPath.h" // 添加路径分析头文件
+
+// ... 原始代码保持不变 ...
+
+    // 在模拟结束后添加敏感性分析输出（以 NO 为例）
+    std::cout << "\n======== SENSITIVITY ANALYSIS FOR NO ========\n" << std::endl;
+    auto kin = sol->kinetics();
+    // 输出 NO 对每个反应的敏感性（近似）
+    for (size_t i = 0; i < kin->nReactions(); ++i) {
+        double sens = 0.0;
+        try {
+            sens = odes.getSensitivity("NO", i); // 若 getSensitivity 未定义需实现或替换为实际方式
+        } catch (...) {
+            std::cout << "Unable to compute sensitivity for reaction " << i << std::endl;
+        }
+        std::cout << "Reaction " << i << ": Sensitivity of NO = " << sens << std::endl;
+    }
+
+    // 添加 N 元素路径分析
+    std::cout << "\n======== REACTION PATH ANALYSIS FOR ELEMENT N ========\n" << std::endl;
+    try {
+        Cantera::ReactionPathDiagram diagram;
+        diagram.title = "Reaction Path Diagram for N";
+        diagram.element = "N";
+        Cantera::ReactionPathBuilder builder;
+        std::ostringstream logfile;
+        builder.build(*kin, "N", logfile, diagram, false);
+
+        std::ofstream dotfile("reaction_path_N.dot");
+        diagram.exportToDot(dotfile);
+        dotfile.close();
+        std::cout << "DOT file for N element path saved to 'reaction_path_N.dot'. Use GraphViz to render it." << std::endl;
+    } catch (std::exception& e) {
+        std::cerr << "Reaction path analysis failed: " << e.what() << std::endl;
+    }
+
+    // 输出最后一次实际步长的计算结果到 output_plasma_final.csv（包含所有物种）
+    std::string outputDir = "/home/megumi/ChemPlasKinProject/cantera/ChemPlasKin/examples/NH3H2AIR";
+    std::string outputPath = outputDir + "/output_plasma_final.csv";
+    std::ofstream finalOutputFile(outputPath);
+    if (!finalOutputFile.is_open()) {
+        std::cerr << "Failed to open the final output file at: " << outputPath << std::endl;
+        return 1;
+    }
+
+    // 写入标题行（所有字段和物种名称）
+    finalOutputFile << "T_gas(K)";
+    for (const auto& sp : gas->speciesNames()) {
+        finalOutputFile << "," << sp;
+    }
+    finalOutputFile << ",NO_ppm_15percentO2" << std::endl;  // 添加 NO 折算列标题
+
+    // 写入数据行（最后一次计算结果）
+    finalOutputFile << gas->temperature();
+    double NO_dens = 0.0, O2_dens = 0.0;
+    for (size_t i = 0; i < gas->nSpecies(); ++i) {
+        double dens = getNumberDens(gas, i);
+        if (dens < 0.0) {
+            dens = 0.0;
+            std::cout << "Warning: Species '" << gas->speciesName(i) << "' has negative density ("
+                      << dens << ") at time " << runTime << ". Setting to 0." << std::endl;
+        }
+        finalOutputFile << "," << dens;
+        if (gas->speciesName(i) == "NO") {
+            NO_dens = dens;
+        } else if (gas->speciesName(i) == "O2") {
+            O2_dens = dens;
+        }
+    }
+    // 折算 NO ppm 到 15%O2
+    double NO_ppm_15O2 = 0.0;
+    if (O2_dens > 0.0) {
+        NO_ppm_15O2 = ((21.0 - 15.0) / (21.0 - (O2_dens / (1e-6 * Avogadro * gas->molarDensity())))) * NO_dens * 1e6;
+    }
+    finalOutputFile << "," << NO_ppm_15O2 << std::endl;
+    finalOutputFile.close();
+    std::cout << "Final results (all species) written to: " << outputPath << std::endl;
+    return 0;

@@ -1,0 +1,263 @@
+import cantera as ct
+import numpy as np
+import pandas as pd
+import matplotlib.pyplot as plt
+import logging
+import os
+import re
+import subprocess
+
+
+print("Cantera version:", ct.__version__)
+print("Cantera path:", ct.__file__)
+# 配置日志记录
+logging.basicConfig(
+    level=logging.INFO,
+    format="%(asctime)s - %(levelname)s - %(message)s",
+    handlers=[
+        logging.FileHandler("batch_simulation.log"),
+        logging.StreamHandler()
+    ]
+)
+
+plt.rcParams['figure.constrained_layout.use'] = True
+
+
+# ======================
+# 全局配置
+# ======================
+BASE_DIR = r"C:\Users\14680\Desktop\article prepare\program\result2\0.20"
+# BASE_DIR = r"C:\Users\14680\Desktop\article p repare\program\burnflame\NO结果图\NO能量沉积"
+MECH_FILE = r"C:\Users\14680\Desktop\article prepare\program\yamlfile\han-NH3H2\hno_new_mod.yaml"
+# MECH_FILE = r"C:\Users\14680\Desktop\article prepare\program\yamlfile\wang-NH3H2\CEU-NH3.yaml"
+FOLDER_PATTERN = r"^0\.d{2}-0\.7-\d{2}$"  # 匹配类似 0.x-0.y-z0 的文件夹名称
+# FOLDER_PATTERN = r"^0\.30-0\.7-\d{2}-\d{3}$"  # 匹配类似 0.x-0.y-z0 的文件夹名称
+INPUT_FILENAME = "output_plasma_final.csv"
+
+
+
+def run_path_analysis(folder_path, gas, flame):
+    """生成含氮反应路径图（N轴）"""
+    logging.info("开始 NO/N 反应路径分析")
+
+    # 取火焰中心的状态
+    center_index = flame.flame.n_points // 2
+    gas.TPY = flame.T[center_index], flame.P, flame.Y[:, center_index]
+
+    # 输出 NO 浓度
+    no_x = gas['NO'].X[0]
+    logging.info(f"火焰中心 NO 摩尔分数: {no_x:.6g}")
+
+    # 构建路径图
+    diagram = ct.ReactionPathDiagram(gas, 'N')
+    diagram.label_threshold = 1e-5  # 可调节阈值
+
+    dot_path = os.path.join(folder_path, 'NO_path.dot')
+    png_path = os.path.join(folder_path, 'NO_path.png')
+
+    # 写入 .dot 文件
+    diagram.write_dot(dot_path)
+
+    # 用 Graphviz 渲染为 PNG
+    try:
+        subprocess.run(['dot', '-Tpng', dot_path, '-o', png_path], check=True)
+        logging.info(f"NO路径图已生成: {png_path}")
+    except Exception as e:
+        logging.error(f"生成 PNG 失败，请确认 dot 可用: {e}")
+
+def run_path_analysis_OH(folder_path, gas, flame):
+    """生成 OH 反应路径图（O轴）"""
+    logging.info("开始 OH/O 反应路径分析")
+
+    # 取火焰中心的状态
+    center_index = flame.flame.n_points // 2
+    gas.TPY = flame.T[center_index], flame.P, flame.Y[:, center_index]
+
+    # 输出 OH 浓度
+    oh_x = gas['OH'].X[0]
+    logging.info(f"火焰中心 OH 摩尔分数: {oh_x:.6g}")
+
+    # 构建路径图（以O为主线）
+    diagram = ct.ReactionPathDiagram(gas, 'O')
+    diagram.label_threshold = 1e-5  # 可调节阈值
+
+    dot_path = os.path.join(folder_path, 'OH_path.dot')
+    png_path = os.path.join(folder_path, 'OH_path.png')
+
+    # 写入 .dot 文件
+    diagram.write_dot(dot_path)
+
+    # 用 Graphviz 渲染为 PNG
+    try:
+        subprocess.run(['dot', '-Tpng', dot_path, '-o', png_path], check=True)
+        logging.info(f"OH路径图已生成: {png_path}")
+    except Exception as e:
+        logging.error(f"生成 PNG 失败，请确认 dot 可用: {e}")
+
+def run_simulation(folder_path):
+    """执行单个文件夹的模拟任务"""
+    logging.info(f"开始处理文件夹: {folder_path}")
+
+    # ======================
+    # 数据读取与预处理
+    # ======================
+    input_file = os.path.join(folder_path, INPUT_FILENAME)
+    try:
+        data = pd.read_csv(input_file)
+        logging.info(f"成功读取输入文件: {input_file}")
+    except Exception as e:
+        logging.error(f"读取输入文件失败: {e}")
+        return
+
+    # 读取温度（带异常处理）
+    try:
+        To = float(data['T_gas(K)'].iloc[0])
+        if not 100 < To < 5000:
+            logging.warning(f"温度 {To} K 超出合理范围 (100-5000K)，已使用默认值 290 K")
+            To = 290
+    except KeyError:
+        To = 290
+        logging.warning("未找到温度列 'T_gas(K)'，使用默认值 290 K")
+
+    # ======================
+    # 初始化气体对象
+    # ======================
+    gas = ct.Solution(MECH_FILE)
+
+    # 过滤无效物种
+    valid_species = []
+    for spec in data.columns:
+        if spec in gas.species_names:
+            if data[spec].sum() > 1e-10:
+                valid_species.append(spec)
+            else:
+                logging.warning(f"忽略摩尔分数过小的物种 '{spec}': {data[spec].sum()}")
+        elif spec != 'T_gas(K)':
+            logging.warning(f"物种 '{spec}' 不在机理文件中，已忽略")
+
+    data = data[valid_species]
+
+    # 归一化摩尔分数
+    def normalize_mole_fractions(df):
+        mole_fractions = df.iloc[0].to_dict()
+        mole_fractions.pop('T_gas(K)', None)
+        total = sum(mole_fractions.values())
+        if total <= 0:
+            raise ValueError("摩尔分数总和非正，请检查输入数据！")
+        return {species: mole_fractions[species] / total for species in mole_fractions}
+
+    try:
+        fuel_comp = normalize_mole_fractions(data)
+    except Exception as e:
+        logging.error(f"归一化失败: {e}")
+        return
+
+    # ======================
+    # 设置初始条件
+    # ======================
+    Po = ct.one_atm
+    width = 0.014  # 火焰区域宽度 (m)
+
+    gas.TPX = To, Po, fuel_comp
+    logging.info(f"初始状态设置: T={gas.T} K, P={gas.P / ct.one_atm} atm")
+
+    # ======================
+    # 火焰模拟计算
+    # ======================
+    flame = ct.FreeFlame(gas, width=width)
+    flame.set_refine_criteria(ratio=2, slope=0.05, curve=0.1)
+
+    try:
+        flame.solve(loglevel=1, auto=True)
+        logging.info(f"计算完成，火焰速度 = {flame.velocity[0]:.4f} m/s")
+    except Exception as e:
+        logging.error(f"火焰模拟失败: {e}")
+        return
+
+    # ======================
+    # 结果处理与输出
+    # ======================
+    profile = flame.to_array()
+
+    # 准备输出数据
+    output_data = {"Position (cm)": np.array(profile.grid * 100).flatten()}
+
+    output_species = ["NH3", "H2", "O2", "N2", "H2O", "NO", 'NO2', "N2O", "NH2", "OH"]
+    for species in output_species:
+        if species in gas.species_names:
+            output_data[species] = np.array(profile(species).X).flatten()
+
+    # NO ppm计算
+    if "NO" in gas.species_names and "O2" in gas.species_names:
+        O2_conc = np.array(profile("O2").X).flatten()
+        NO_conc = np.array(profile("NO").X).flatten()
+        NO2_conc = np.array(profile("NO2").X).flatten()
+        output_data["NO_ppm"] = ((21 - 15) / (21 - O2_conc)) * NO_conc * 1e6
+        output_data["NO2_ppm"] = ((21 - 15) / (21 - O2_conc)) * NO2_conc * 1e6
+        output_data["NOx_ppm"] =output_data["NO_ppm"]+output_data["NO2_ppm"]
+
+    # 保存CSV
+    output_df = pd.DataFrame(output_data)
+    output_csv = os.path.join(folder_path, "flame_species_profile.csv")
+    output_df.to_csv(output_csv, index=False)
+    logging.info(f"CSV结果已保存到: {output_csv}")
+
+    # ======================
+    # 可视化与保存图片
+    # ======================
+    # 温度分布
+    fig, ax = plt.subplots()
+    ax.plot(profile.grid * 100, profile.T, ".-")
+    ax.set_xlabel("Distance [cm]")
+    ax.set_ylabel("Temperature [K]")
+    plt.savefig(os.path.join(folder_path, "temperature_profile.png"))
+    plt.close()
+
+    # 物种分布
+    fig, ax = plt.subplots()
+    for species in output_species:
+        if species in gas.species_names:
+            ax.plot(profile.grid * 100, np.array(profile(species).X).flatten(), label=species)
+    ax.legend()
+    ax.set_xlabel("Distance [cm]")
+    ax.set_ylabel("Mole fraction [-]")
+    plt.savefig(os.path.join(folder_path, "species_profiles.png"))
+    plt.close()
+
+    fig, ax = plt.subplots()
+
+    ax.plot(profile.grid * 100, np.array(profile("NO").X).flatten(), label="NO_ppm", color='red')  # 可以指定颜色
+    ax.legend()
+    ax.set_xlabel("Distance [cm]")
+    ax.set_ylabel("Mole fraction [-]")
+    plt.savefig(os.path.join(folder_path, "species_profiles_NO.png"))
+    plt.close()
+
+
+    # NO\OH 反应路径分析
+    run_path_analysis_OH(folder_path, gas, flame)
+
+    logging.info(f"文件夹处理完成: {folder_path}\n{'=' * 50}")
+
+
+# ======================
+# 主程序
+# ======================
+if __name__ == "__main__":
+    logging.info("开始批量模拟任务")
+
+    # 遍历目标文件夹
+    for folder_name in os.listdir(BASE_DIR):
+        folder_path = os.path.join(BASE_DIR, folder_name)
+
+        # 验证文件夹是否符合命名规范
+        if os.path.isdir(folder_path) and re.match(FOLDER_PATTERN, folder_name):
+            # 检查输入文件是否存在
+            if os.path.exists(os.path.join(folder_path, INPUT_FILENAME)):
+                run_simulation(folder_path)
+            else:
+                logging.warning(f"跳过文件夹 {folder_name}，缺少输入文件 {INPUT_FILENAME}")
+        else:
+            logging.debug(f"跳过非目标文件夹: {folder_name}")
+
+    logging.info("所有批量模拟任务完成！")

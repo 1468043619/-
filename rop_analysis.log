@@ -1,0 +1,73 @@
+2025-07-16 12:24:57,127 - INFO - 开始批量 ROP 分析任务
+2025-07-16 12:24:57,127 - INFO - 开始 ROP 分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-0.0 -> 物种 OH
+2025-07-16 12:24:57,135 - INFO - 输入温度: 1390.0
+2025-07-16 16:12:47,853 - INFO - 开始批量 ROP 分析任务
+2025-07-16 16:12:47,854 - INFO - 开始 ROP 分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-0.0 -> 物种 OH
+2025-07-16 16:12:47,870 - INFO - 输入温度: 1390.0
+2025-07-16 16:15:14,010 - INFO - ROP 图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-0.0\OH_top10_rop.png
+2025-07-16 16:15:14,010 - INFO - 开始 ROP 分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-10.0 -> 物种 OH
+2025-07-16 16:15:14,020 - INFO - 输入温度: 1390.0
+2025-07-16 16:18:26,263 - INFO - ROP 图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-10.0\OH_top10_rop.png
+2025-07-16 16:18:26,264 - INFO - 开始 ROP 分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-5.0 -> 物种 OH
+2025-07-16 16:18:26,273 - INFO - 输入温度: 1390.0
+2025-07-16 16:22:34,661 - INFO - ROP 图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-5.0\OH_top10_rop.png
+2025-07-16 16:22:34,661 - INFO - 开始 ROP 分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-11.0 -> 物种 OH
+2025-07-16 16:22:34,666 - INFO - 输入温度: 1414.875
+2025-07-16 16:24:38,891 - INFO - ROP 图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-11.0\OH_top10_rop.png
+2025-07-16 16:24:38,891 - INFO - 开始 ROP 分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-11.5 -> 物种 OH
+2025-07-16 16:24:38,896 - INFO - 输入温度: 1437.395
+2025-07-16 16:27:11,544 - INFO - ROP 图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-11.5\OH_top10_rop.png
+2025-07-16 16:27:11,545 - INFO - 开始 ROP 分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-12.0 -> 物种 OH
+2025-07-16 16:27:11,556 - INFO - 输入温度: 1461.6970000000001
+2025-07-16 16:29:18,650 - INFO - ROP 图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-12.0\OH_top10_rop.png
+2025-07-16 16:29:18,650 - INFO - 开始 ROP 分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-12.5 -> 物种 OH
+2025-07-16 16:29:18,654 - INFO - 输入温度: 1477.12
+2025-07-16 16:31:17,914 - INFO - ROP 图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-12.5\OH_top10_rop.png
+2025-07-16 16:37:04,743 - INFO - 开始批量 ROP 分析任务
+2025-07-16 16:37:04,745 - INFO - 开始 ROP 分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-0.0 -> 物种 OH
+2025-07-16 16:37:04,751 - INFO - 输入温度: 1390.0
+2025-07-16 16:41:12,629 - INFO - ROP 图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-0.0\OH_top10_rop.png
+2025-07-16 16:41:12,630 - INFO - 开始 ROP 分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-10.0 -> 物种 OH
+2025-07-16 16:41:12,635 - INFO - 输入温度: 1390.0
+2025-07-16 16:43:15,692 - INFO - ROP 图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-10.0\OH_top10_rop.png
+2025-07-16 16:43:15,692 - INFO - 开始 ROP 分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-5.0 -> 物种 OH
+2025-07-16 16:43:15,696 - INFO - 输入温度: 1390.0
+2025-07-16 16:45:56,049 - INFO - ROP 图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-5.0\OH_top10_rop.png
+2025-07-16 16:45:56,050 - INFO - 开始 ROP 分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-11.0 -> 物种 OH
+2025-07-16 16:45:56,058 - INFO - 输入温度: 1414.875
+2025-07-16 16:50:28,857 - INFO - ROP 图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-11.0\OH_top10_rop.png
+2025-07-16 16:50:28,857 - INFO - 开始 ROP 分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-11.5 -> 物种 OH
+2025-07-16 16:50:28,866 - INFO - 输入温度: 1437.395
+2025-07-16 16:55:01,944 - INFO - ROP 图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-11.5\OH_top10_rop.png
+2025-07-16 16:55:01,945 - INFO - 开始 ROP 分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-12.0 -> 物种 OH
+2025-07-16 16:55:01,955 - INFO - 输入温度: 1461.6970000000001
+2025-07-16 16:59:37,462 - INFO - ROP 图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-12.0\OH_top10_rop.png
+2025-07-16 16:59:37,462 - INFO - 开始 ROP 分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-12.5 -> 物种 OH
+2025-07-16 16:59:37,472 - INFO - 输入温度: 1477.12
+2025-07-16 17:04:10,409 - INFO - ROP 图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-12.5\OH_top10_rop.png
+2025-07-16 17:11:09,997 - INFO - 开始批量 ROP 分析任务
+2025-07-16 17:11:09,998 - INFO - 开始 ROP 分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-0.0 -> 物种 OH
+2025-07-16 17:11:10,004 - INFO - 输入温度: 1390.0
+2025-07-16 17:13:06,884 - INFO - ROP 图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-0.0\OH_top10_rop.png
+2025-07-16 17:13:06,884 - INFO - 开始 ROP 分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-10.0 -> 物种 OH
+2025-07-16 17:13:06,889 - INFO - 输入温度: 1390.0
+2025-07-16 17:15:04,838 - INFO - ROP 图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-10.0\OH_top10_rop.png
+2025-07-16 17:15:04,838 - INFO - 开始 ROP 分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-5.0 -> 物种 OH
+2025-07-16 17:15:04,843 - INFO - 输入温度: 1390.0
+2025-07-16 17:17:03,872 - INFO - ROP 图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-5.0\OH_top10_rop.png
+2025-07-16 17:17:03,872 - INFO - 开始 ROP 分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-11.0 -> 物种 OH
+2025-07-16 17:17:03,877 - INFO - 输入温度: 1414.875
+2025-07-16 17:19:02,391 - INFO - ROP 图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-11.0\OH_top10_rop.png
+2025-07-16 17:19:02,391 - INFO - 开始 ROP 分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-11.5 -> 物种 OH
+2025-07-16 17:19:02,396 - INFO - 输入温度: 1437.395
+2025-07-16 17:21:01,844 - INFO - ROP 图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-11.5\OH_top10_rop.png
+2025-07-16 17:21:01,844 - INFO - 开始 ROP 分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-12.0 -> 物种 OH
+2025-07-16 17:21:01,850 - INFO - 输入温度: 1461.6970000000001
+2025-07-16 17:22:59,883 - INFO - ROP 图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-12.0\OH_top10_rop.png
+2025-07-16 17:22:59,884 - INFO - 开始 ROP 分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-12.5 -> 物种 OH
+2025-07-16 17:22:59,888 - INFO - 输入温度: 1477.12
+2025-07-16 17:24:58,479 - INFO - ROP 图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-12.5\OH_top10_rop.png
+2025-07-16 17:24:58,772 - INFO - 跨工况 ROP 对比柱状图已生成: C:\Users\14680\Desktop\article prepare\program\result2\0.30\OH_ROP_integrated_comparison_top10_bar_vertical.png
+2025-10-29 12:29:10,153 - INFO - 开始批量 ROP 分析任务
+2025-11-20 00:59:38,933 - INFO - 开始批量 ROP 分析任务
+2025-11-20 01:31:21,285 - INFO - 开始批量 ROP 分析任务

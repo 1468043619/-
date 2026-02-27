@@ -1,0 +1,120 @@
+2026-02-24 16:58:14,134 - INFO - 🚀 开始批量模拟任务
+2026-02-24 16:58:14,135 - WARNING - 跳过: global_ROP_summary.csv
+2026-02-24 16:58:14,135 - INFO - ▶ 开始处理: C:\Users\14680\Desktop\article prepare\program\不同掺氢比2\H2 blending ratio=0.20 Voltage=12.0kV
+2026-02-24 16:58:18,227 - INFO - [OK] 火焰求解完成，速度 = 0.0915 m/s
+2026-02-24 16:58:18,371 - INFO - 开始 N 反应路径分析
+2026-02-24 16:58:18,858 - INFO - N 路径图生成成功: C:\Users\14680\Desktop\article prepare\program\不同掺氢比2\H2 blending ratio=0.20 Voltage=12.0kV\NO_path.png
+2026-02-24 16:58:18,858 - INFO - 开始 O 反应路径分析
+2026-02-24 16:58:19,337 - INFO - O 路径图生成成功: C:\Users\14680\Desktop\article prepare\program\不同掺氢比2\H2 blending ratio=0.20 Voltage=12.0kV\OH_path.png
+2026-02-24 16:58:19,337 - INFO - 开始 ROP 分析：目标物种 OH
+2026-02-24 16:58:19,352 - INFO - NH3 + OH <=> H2O + NH2                                       -4.339e-01 mol/m3·s
+2026-02-24 16:58:19,352 - INFO - H + O2 <=> O + OH                                            +3.658e-01 mol/m3·s
+2026-02-24 16:58:19,352 - INFO - 2 OH <=> H2O + O                                             +2.532e-01 mol/m3·s
+2026-02-24 16:58:19,352 - INFO - H2 + OH <=> H + H2O                                          -2.466e-01 mol/m3·s
+2026-02-24 16:58:19,353 - INFO - NH2 + OH <=> H2O + NH                                        -8.015e-02 mol/m3·s
+2026-02-24 16:58:19,353 - INFO - NH2 + NO <=> NNH + OH                                        +5.083e-02 mol/m3·s
+2026-02-24 16:58:19,353 - INFO - H2 + O <=> H + OH                                            +3.928e-02 mol/m3·s
+2026-02-24 16:58:19,353 - INFO - HNO + OH <=> H2O + NO                                        -3.634e-02 mol/m3·s
+2026-02-24 16:58:19,353 - INFO - H + N2O <=> N2 + OH                                          +3.443e-02 mol/m3·s
+2026-02-24 16:58:19,353 - INFO - NH3 + O <=> NH2 + OH                                         +2.978e-02 mol/m3·s
+2026-02-24 16:58:19,356 - INFO - ▶ 开始处理: C:\Users\14680\Desktop\article prepare\program\不同掺氢比2\H2 blending ratio=0.25 Voltage=12.0kV
+2026-02-24 16:58:23,731 - INFO - [OK] 火焰求解完成，速度 = 0.1070 m/s
+2026-02-24 16:58:23,852 - INFO - 开始 N 反应路径分析
+2026-02-24 16:58:24,319 - INFO - N 路径图生成成功: C:\Users\14680\Desktop\article prepare\program\不同掺氢比2\H2 blending ratio=0.25 Voltage=12.0kV\NO_path.png
+2026-02-24 16:58:24,319 - INFO - 开始 O 反应路径分析
+2026-02-24 16:58:24,811 - INFO - O 路径图生成成功: C:\Users\14680\Desktop\article prepare\program\不同掺氢比2\H2 blending ratio=0.25 Voltage=12.0kV\OH_path.png
+2026-02-24 16:58:24,811 - INFO - 开始 ROP 分析：目标物种 OH
+2026-02-24 16:58:24,826 - INFO - NH3 + OH <=> H2O + NH2                                       -4.769e-01 mol/m3·s
+2026-02-24 16:58:24,826 - INFO - H + O2 <=> O + OH                                            +4.291e-01 mol/m3·s
+2026-02-24 16:58:24,826 - INFO - H2 + OH <=> H + H2O                                          -3.243e-01 mol/m3·s
+2026-02-24 16:58:24,826 - INFO - 2 OH <=> H2O + O                                             +2.775e-01 mol/m3·s
+2026-02-24 16:58:24,826 - INFO - NH2 + OH <=> H2O + NH                                        -8.337e-02 mol/m3·s
+2026-02-24 16:58:24,826 - INFO - NH2 + NO <=> NNH + OH                                        +5.531e-02 mol/m3·s
+2026-02-24 16:58:24,826 - INFO - H2 + O <=> H + OH                                            +5.300e-02 mol/m3·s
+2026-02-24 16:58:24,826 - INFO - H + N2O <=> N2 + OH                                          +4.124e-02 mol/m3·s
+2026-02-24 16:58:24,826 - INFO - HNO + OH <=> H2O + NO                                        -3.958e-02 mol/m3·s
+2026-02-24 16:58:24,826 - INFO - NH3 + O <=> NH2 + OH                                         +3.367e-02 mol/m3·s
+2026-02-24 16:58:24,829 - INFO - ▶ 开始处理: C:\Users\14680\Desktop\article prepare\program\不同掺氢比2\H2 blending ratio=0.30 Voltage=12.0kV
+2026-02-24 16:58:28,911 - INFO - [OK] 火焰求解完成，速度 = 0.1262 m/s
+2026-02-24 16:58:29,031 - INFO - 开始 N 反应路径分析
+2026-02-24 16:58:29,482 - INFO - N 路径图生成成功: C:\Users\14680\Desktop\article prepare\program\不同掺氢比2\H2 blending ratio=0.30 Voltage=12.0kV\NO_path.png
+2026-02-24 16:58:29,483 - INFO - 开始 O 反应路径分析
+2026-02-24 16:58:29,940 - INFO - O 路径图生成成功: C:\Users\14680\Desktop\article prepare\program\不同掺氢比2\H2 blending ratio=0.30 Voltage=12.0kV\OH_path.png
+2026-02-24 16:58:29,940 - INFO - 开始 ROP 分析：目标物种 OH
+2026-02-24 16:58:29,954 - INFO - NH3 + OH <=> H2O + NH2                                       -5.245e-01 mol/m3·s
+2026-02-24 16:58:29,954 - INFO - H + O2 <=> O + OH                                            +5.067e-01 mol/m3·s
+2026-02-24 16:58:29,954 - INFO - H2 + OH <=> H + H2O                                          -4.251e-01 mol/m3·s
+2026-02-24 16:58:29,954 - INFO - 2 OH <=> H2O + O                                             +3.040e-01 mol/m3·s
+2026-02-24 16:58:29,954 - INFO - NH2 + OH <=> H2O + NH                                        -8.628e-02 mol/m3·s
+2026-02-24 16:58:29,954 - INFO - H2 + O <=> H + OH                                            +7.191e-02 mol/m3·s
+2026-02-24 16:58:29,954 - INFO - NH2 + NO <=> NNH + OH                                        +6.000e-02 mol/m3·s
+2026-02-24 16:58:29,954 - INFO - H + N2O <=> N2 + OH                                          +4.933e-02 mol/m3·s
+2026-02-24 16:58:29,954 - INFO - HNO + OH <=> H2O + NO                                        -4.280e-02 mol/m3·s
+2026-02-24 16:58:29,954 - INFO - NH3 + O <=> NH2 + OH                                         +3.819e-02 mol/m3·s
+2026-02-24 16:58:29,957 - WARNING - 跳过: N2D_ROP_integrated_comparison_top10_bar_vertical_log.png
+2026-02-24 16:58:29,957 - WARNING - 跳过: NO_sensitivity_comparison_top8_bar_vertical.png
+2026-02-24 16:58:29,957 - WARNING - 跳过: NO_sensitivity_oxidation.png
+2026-02-24 16:58:29,957 - WARNING - 跳过: NO_sensitivity_plasma.png
+2026-02-24 16:58:29,958 - WARNING - 跳过: O1d_ROP_integrated_comparison_top10_bar_vertical.png
+2026-02-24 16:58:29,958 - WARNING - 跳过: O1D_ROP_integrated_comparison_top10_bar_vertical_log.png
+2026-02-24 16:58:29,958 - WARNING - 跳过: OH_ppm_vs_time.png
+2026-02-24 16:58:29,958 - WARNING - 跳过: Oh_ROP_integrated_comparison_top10_bar_vertical.png
+2026-02-24 16:58:29,958 - WARNING - 跳过: OH_ROP_integrated_comparison_top10_bar_vertical_log.png
+2026-02-24 16:58:29,958 - WARNING - 跳过: OH_sensitivity_comparison_top10_bar_vertical.png
+2026-02-24 16:58:29,958 - WARNING - 跳过: OH_sensitivity_comparison_top8_bar_vertical.png
+2026-02-24 16:58:29,958 - WARNING - 跳过: ROP_integrated_comparison.png
+2026-02-24 16:58:29,958 - WARNING - 跳过: ROP_integrated_comparison_top8_bar_vertical.png
+2026-02-24 16:58:29,963 - INFO - 🚀 开始批量模拟任务
+2026-02-24 16:58:29,963 - INFO - ▶ 开始处理: C:\Users\14680\Desktop\article prepare\program\不同掺氢比2\H2 blending ratio=0.20 Voltage=12.0kV
+2026-02-24 16:58:33,942 - INFO - [OK] 火焰求解完成，速度 = 0.0915 m/s
+2026-02-24 16:58:34,147 - INFO - 开始 N 反应路径分析
+2026-02-24 16:58:34,630 - INFO - N 路径图生成成功: C:\Users\14680\Desktop\article prepare\program\不同掺氢比2\H2 blending ratio=0.20 Voltage=12.0kV\NO_path.png
+2026-02-24 16:58:34,630 - INFO - 开始 O 反应路径分析
+2026-02-24 16:58:35,099 - INFO - O 路径图生成成功: C:\Users\14680\Desktop\article prepare\program\不同掺氢比2\H2 blending ratio=0.20 Voltage=12.0kV\OH_path.png
+2026-02-24 16:58:35,099 - INFO - 开始 ROP 分析：目标物种 OH
+2026-02-24 16:58:35,113 - INFO - NH3 + OH <=> H2O + NH2                                       -4.339e-01 mol/m3·s
+2026-02-24 16:58:35,113 - INFO - H + O2 <=> O + OH                                            +3.658e-01 mol/m3·s
+2026-02-24 16:58:35,114 - INFO - 2 OH <=> H2O + O                                             +2.532e-01 mol/m3·s
+2026-02-24 16:58:35,114 - INFO - H2 + OH <=> H + H2O                                          -2.466e-01 mol/m3·s
+2026-02-24 16:58:35,114 - INFO - NH2 + OH <=> H2O + NH                                        -8.015e-02 mol/m3·s
+2026-02-24 16:58:35,114 - INFO - NH2 + NO <=> NNH + OH                                        +5.083e-02 mol/m3·s
+2026-02-24 16:58:35,114 - INFO - H2 + O <=> H + OH                                            +3.928e-02 mol/m3·s
+2026-02-24 16:58:35,114 - INFO - HNO + OH <=> H2O + NO                                        -3.634e-02 mol/m3·s
+2026-02-24 16:58:35,114 - INFO - H + N2O <=> N2 + OH                                          +3.443e-02 mol/m3·s
+2026-02-24 16:58:35,114 - INFO - NH3 + O <=> NH2 + OH                                         +2.978e-02 mol/m3·s
+2026-02-24 16:58:35,117 - INFO - ▶ 开始处理: C:\Users\14680\Desktop\article prepare\program\不同掺氢比2\H2 blending ratio=0.25 Voltage=12.0kV
+2026-02-24 16:58:39,454 - INFO - [OK] 火焰求解完成，速度 = 0.1070 m/s
+2026-02-24 16:58:39,658 - INFO - 开始 N 反应路径分析
+2026-02-24 16:58:40,118 - INFO - N 路径图生成成功: C:\Users\14680\Desktop\article prepare\program\不同掺氢比2\H2 blending ratio=0.25 Voltage=12.0kV\NO_path.png
+2026-02-24 16:58:40,118 - INFO - 开始 O 反应路径分析
+2026-02-24 16:58:40,597 - INFO - O 路径图生成成功: C:\Users\14680\Desktop\article prepare\program\不同掺氢比2\H2 blending ratio=0.25 Voltage=12.0kV\OH_path.png
+2026-02-24 16:58:40,597 - INFO - 开始 ROP 分析：目标物种 OH
+2026-02-24 16:58:40,612 - INFO - NH3 + OH <=> H2O + NH2                                       -4.769e-01 mol/m3·s
+2026-02-24 16:58:40,612 - INFO - H + O2 <=> O + OH                                            +4.291e-01 mol/m3·s
+2026-02-24 16:58:40,612 - INFO - H2 + OH <=> H + H2O                                          -3.243e-01 mol/m3·s
+2026-02-24 16:58:40,612 - INFO - 2 OH <=> H2O + O                                             +2.775e-01 mol/m3·s
+2026-02-24 16:58:40,612 - INFO - NH2 + OH <=> H2O + NH                                        -8.337e-02 mol/m3·s
+2026-02-24 16:58:40,612 - INFO - NH2 + NO <=> NNH + OH                                        +5.531e-02 mol/m3·s
+2026-02-24 16:58:40,612 - INFO - H2 + O <=> H + OH                                            +5.300e-02 mol/m3·s
+2026-02-24 16:58:40,612 - INFO - H + N2O <=> N2 + OH                                          +4.124e-02 mol/m3·s
+2026-02-24 16:58:40,612 - INFO - HNO + OH <=> H2O + NO                                        -3.958e-02 mol/m3·s
+2026-02-24 16:58:40,612 - INFO - NH3 + O <=> NH2 + OH                                         +3.367e-02 mol/m3·s
+2026-02-24 16:58:40,615 - INFO - ▶ 开始处理: C:\Users\14680\Desktop\article prepare\program\不同掺氢比2\H2 blending ratio=0.30 Voltage=12.0kV
+2026-02-24 16:58:44,845 - INFO - [OK] 火焰求解完成，速度 = 0.1262 m/s
+2026-02-24 16:58:45,043 - INFO - 开始 N 反应路径分析
+2026-02-24 16:58:45,494 - INFO - N 路径图生成成功: C:\Users\14680\Desktop\article prepare\program\不同掺氢比2\H2 blending ratio=0.30 Voltage=12.0kV\NO_path.png
+2026-02-24 16:58:45,494 - INFO - 开始 O 反应路径分析
+2026-02-24 16:58:45,948 - INFO - O 路径图生成成功: C:\Users\14680\Desktop\article prepare\program\不同掺氢比2\H2 blending ratio=0.30 Voltage=12.0kV\OH_path.png
+2026-02-24 16:58:45,949 - INFO - 开始 ROP 分析：目标物种 OH
+2026-02-24 16:58:45,963 - INFO - NH3 + OH <=> H2O + NH2                                       -5.245e-01 mol/m3·s
+2026-02-24 16:58:45,963 - INFO - H + O2 <=> O + OH                                            +5.067e-01 mol/m3·s
+2026-02-24 16:58:45,963 - INFO - H2 + OH <=> H + H2O                                          -4.251e-01 mol/m3·s
+2026-02-24 16:58:45,963 - INFO - 2 OH <=> H2O + O                                             +3.040e-01 mol/m3·s
+2026-02-24 16:58:45,963 - INFO - NH2 + OH <=> H2O + NH                                        -8.628e-02 mol/m3·s
+2026-02-24 16:58:45,963 - INFO - H2 + O <=> H + OH                                            +7.191e-02 mol/m3·s
+2026-02-24 16:58:45,963 - INFO - NH2 + NO <=> NNH + OH                                        +6.000e-02 mol/m3·s
+2026-02-24 16:58:45,963 - INFO - H + N2O <=> N2 + OH                                          +4.933e-02 mol/m3·s
+2026-02-24 16:58:45,963 - INFO - HNO + OH <=> H2O + NO                                        -4.280e-02 mol/m3·s
+2026-02-24 16:58:45,963 - INFO - NH3 + O <=> NH2 + OH                                         +3.819e-02 mol/m3·s
+2026-02-24 16:58:45,969 - INFO - 💾 计算完成，数据已导出至: C:\Users\14680\Desktop\article prepare\program\不同掺氢比2\all_rop_data.csv
+2026-02-24 16:58:47,310 - INFO - 📊 跨工况 ROP 对比图生成完成！

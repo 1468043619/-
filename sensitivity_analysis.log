@@ -1,0 +1,700 @@
+2025-07-16 12:20:58,851 - INFO - 开始批量敏感性分析任务
+2025-07-16 12:20:58,851 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-0.0 -> 物种 OH
+2025-07-16 12:20:58,860 - INFO - 输入温度: 1390.0
+2025-07-16 12:21:06,504 - INFO - 敏感性分析完成。
+2025-07-16 12:21:07,203 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-0.0\OH_sensitivity.png
+2025-07-16 12:21:07,204 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-10.0 -> 物种 OH
+2025-07-16 12:21:07,208 - INFO - 输入温度: 1390.0
+2025-07-16 12:21:14,735 - INFO - 敏感性分析完成。
+2025-07-16 12:21:15,018 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-10.0\OH_sensitivity.png
+2025-07-16 12:21:15,018 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-5.0 -> 物种 OH
+2025-07-16 12:21:15,022 - INFO - 输入温度: 1390.0
+2025-07-16 12:21:22,417 - INFO - 敏感性分析完成。
+2025-07-16 12:21:22,693 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-5.0\OH_sensitivity.png
+2025-07-16 12:21:22,693 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-11.0 -> 物种 OH
+2025-07-16 12:21:22,698 - INFO - 输入温度: 1414.875
+2025-07-16 12:21:29,959 - INFO - 敏感性分析完成。
+2025-07-16 12:21:30,415 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-11.0\OH_sensitivity.png
+2025-07-16 12:21:30,415 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-11.5 -> 物种 OH
+2025-07-16 12:21:30,420 - INFO - 输入温度: 1437.395
+2025-07-16 12:21:37,643 - INFO - 敏感性分析完成。
+2025-07-16 12:21:37,902 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-11.5\OH_sensitivity.png
+2025-07-16 12:21:37,903 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-12.0 -> 物种 OH
+2025-07-16 12:21:37,907 - INFO - 输入温度: 1461.702
+2025-07-16 12:21:45,217 - INFO - 敏感性分析完成。
+2025-07-16 12:21:45,489 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-12.0\OH_sensitivity.png
+2025-07-16 12:21:45,491 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-12.5 -> 物种 OH
+2025-07-16 12:21:45,496 - INFO - 输入温度: 1477.114
+2025-07-16 12:21:53,255 - INFO - 敏感性分析完成。
+2025-07-16 12:21:53,539 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-12.5\OH_sensitivity.png
+2025-07-16 12:26:34,843 - INFO - 开始批量敏感性分析任务
+2025-07-16 12:26:34,843 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-0.0 -> 物种 OH
+2025-07-16 12:26:34,851 - INFO - 输入温度: 1390.0
+2025-07-16 12:26:42,467 - INFO - 敏感性分析完成。
+2025-07-16 12:26:43,119 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-0.0\OH_sensitivity.png
+2025-07-16 12:26:43,120 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-10.0 -> 物种 OH
+2025-07-16 12:26:43,124 - INFO - 输入温度: 1390.0
+2025-07-16 12:26:50,536 - INFO - 敏感性分析完成。
+2025-07-16 12:26:50,830 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-10.0\OH_sensitivity.png
+2025-07-16 12:26:50,830 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-5.0 -> 物种 OH
+2025-07-16 12:26:50,835 - INFO - 输入温度: 1390.0
+2025-07-16 12:26:58,253 - INFO - 敏感性分析完成。
+2025-07-16 12:26:58,541 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-5.0\OH_sensitivity.png
+2025-07-16 12:26:58,543 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-11.0 -> 物种 OH
+2025-07-16 12:26:58,547 - INFO - 输入温度: 1414.875
+2025-07-16 12:27:05,867 - INFO - 敏感性分析完成。
+2025-07-16 12:27:06,337 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-11.0\OH_sensitivity.png
+2025-07-16 12:27:06,337 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-11.5 -> 物种 OH
+2025-07-16 12:27:06,342 - INFO - 输入温度: 1437.395
+2025-07-16 12:27:14,468 - INFO - 敏感性分析完成。
+2025-07-16 12:27:14,747 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-11.5\OH_sensitivity.png
+2025-07-16 12:27:14,747 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-12.0 -> 物种 OH
+2025-07-16 12:27:14,751 - INFO - 输入温度: 1461.702
+2025-07-16 12:27:22,851 - INFO - 敏感性分析完成。
+2025-07-16 12:27:23,136 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-12.0\OH_sensitivity.png
+2025-07-16 12:27:23,136 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-12.5 -> 物种 OH
+2025-07-16 12:27:23,140 - INFO - 输入温度: 1477.114
+2025-07-16 12:27:31,277 - INFO - 敏感性分析完成。
+2025-07-16 12:27:31,545 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-12.5\OH_sensitivity.png
+2025-07-16 12:27:32,617 - INFO - 跨工况敏感性对比柱状图已生成: C:\Users\14680\Desktop\article prepare\program\result2\0.30\OH_sensitivity_comparison_top_bar_vertical.png
+2025-07-16 12:32:18,345 - INFO - 开始批量敏感性分析任务
+2025-07-16 12:32:18,346 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-0.0 -> 物种 OH
+2025-07-16 12:32:18,353 - INFO - 输入温度: 1390.0
+2025-07-16 12:32:25,928 - INFO - 敏感性分析完成。
+2025-07-16 12:32:26,433 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-0.0\OH_sensitivity.png
+2025-07-16 12:32:26,433 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-10.0 -> 物种 OH
+2025-07-16 12:32:26,437 - INFO - 输入温度: 1390.0
+2025-07-16 12:32:33,972 - INFO - 敏感性分析完成。
+2025-07-16 12:32:34,281 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-10.0\OH_sensitivity.png
+2025-07-16 12:32:34,281 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-5.0 -> 物种 OH
+2025-07-16 12:32:34,286 - INFO - 输入温度: 1390.0
+2025-07-16 12:32:41,785 - INFO - 敏感性分析完成。
+2025-07-16 12:32:42,089 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-5.0\OH_sensitivity.png
+2025-07-16 12:32:42,089 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-11.0 -> 物种 OH
+2025-07-16 12:32:42,093 - INFO - 输入温度: 1414.875
+2025-07-16 12:32:49,241 - INFO - 敏感性分析完成。
+2025-07-16 12:32:49,700 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-11.0\OH_sensitivity.png
+2025-07-16 12:32:49,700 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-11.5 -> 物种 OH
+2025-07-16 12:32:49,705 - INFO - 输入温度: 1437.395
+2025-07-16 12:32:57,068 - INFO - 敏感性分析完成。
+2025-07-16 12:32:57,333 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-11.5\OH_sensitivity.png
+2025-07-16 12:32:57,334 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-12.0 -> 物种 OH
+2025-07-16 12:32:57,337 - INFO - 输入温度: 1461.702
+2025-07-16 12:33:06,931 - INFO - 敏感性分析完成。
+2025-07-16 12:33:07,443 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-12.0\OH_sensitivity.png
+2025-07-16 12:33:07,443 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-12.5 -> 物种 OH
+2025-07-16 12:33:07,452 - INFO - 输入温度: 1477.114
+2025-07-16 12:33:22,102 - INFO - 敏感性分析完成。
+2025-07-16 12:33:22,643 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-12.5\OH_sensitivity.png
+2025-07-16 12:33:24,442 - INFO - 跨工况敏感性对比柱状图已生成: C:\Users\14680\Desktop\article prepare\program\result2\0.30\OH_sensitivity_comparison_top8_bar_vertical.png
+2025-07-16 12:34:07,957 - INFO - 开始批量敏感性分析任务
+2025-07-16 12:34:07,957 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-0.0 -> 物种 OH
+2025-07-16 12:34:07,963 - INFO - 输入温度: 1390.0
+2025-07-16 12:34:14,701 - INFO - 敏感性分析完成。
+2025-07-16 12:34:15,164 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-0.0\OH_sensitivity.png
+2025-07-16 12:34:15,164 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-10.0 -> 物种 OH
+2025-07-16 12:34:15,170 - INFO - 输入温度: 1390.0
+2025-07-16 12:35:07,636 - INFO - 开始批量敏感性分析任务
+2025-07-16 12:35:07,637 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-0.0 -> 物种 OH
+2025-07-16 12:35:07,643 - INFO - 输入温度: 1390.0
+2025-07-16 12:35:14,550 - INFO - 敏感性分析完成。
+2025-07-16 12:35:14,985 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-0.0\OH_sensitivity.png
+2025-07-16 12:35:14,985 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-10.0 -> 物种 OH
+2025-07-16 12:35:14,990 - INFO - 输入温度: 1390.0
+2025-07-16 12:35:21,877 - INFO - 敏感性分析完成。
+2025-07-16 12:35:22,153 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-10.0\OH_sensitivity.png
+2025-07-16 12:35:22,153 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-5.0 -> 物种 OH
+2025-07-16 12:35:22,157 - INFO - 输入温度: 1390.0
+2025-07-16 12:35:29,078 - INFO - 敏感性分析完成。
+2025-07-16 12:35:29,377 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-5.0\OH_sensitivity.png
+2025-07-16 12:35:29,377 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-11.0 -> 物种 OH
+2025-07-16 12:35:29,381 - INFO - 输入温度: 1414.875
+2025-07-16 12:35:35,930 - INFO - 敏感性分析完成。
+2025-07-16 12:35:36,438 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-11.0\OH_sensitivity.png
+2025-07-16 12:35:36,439 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-11.5 -> 物种 OH
+2025-07-16 12:35:36,442 - INFO - 输入温度: 1437.395
+2025-07-16 12:35:43,301 - INFO - 敏感性分析完成。
+2025-07-16 12:35:43,571 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-11.5\OH_sensitivity.png
+2025-07-16 12:35:43,572 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-12.0 -> 物种 OH
+2025-07-16 12:35:43,576 - INFO - 输入温度: 1461.702
+2025-07-16 12:35:50,322 - INFO - 敏感性分析完成。
+2025-07-16 12:35:50,571 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-12.0\OH_sensitivity.png
+2025-07-16 12:35:50,571 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-12.5 -> 物种 OH
+2025-07-16 12:35:50,576 - INFO - 输入温度: 1477.12
+2025-07-16 12:35:57,279 - INFO - 敏感性分析完成。
+2025-07-16 12:35:57,519 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-12.5\OH_sensitivity.png
+2025-07-16 12:35:58,418 - INFO - 跨工况敏感性对比柱状图已生成: C:\Users\14680\Desktop\article prepare\program\result2\0.30\OH_sensitivity_comparison_top8_bar_vertical.png
+2025-07-16 12:58:11,593 - INFO - 开始批量敏感性分析任务
+2025-07-16 12:58:11,593 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-0.0 -> 物种 OH
+2025-07-16 12:58:11,602 - INFO - 输入温度: 1390.0
+2025-07-16 12:58:39,232 - INFO - 开始批量敏感性分析任务
+2025-07-16 12:58:39,232 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-0.0 -> 物种 OH
+2025-07-16 12:58:39,240 - INFO - 输入温度: 1390.0
+2025-07-16 12:58:47,540 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-0.0\OH_sensitivity.png
+2025-07-16 12:58:47,540 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-10.0 -> 物种 OH
+2025-07-16 12:58:47,545 - INFO - 输入温度: 1390.0
+2025-07-16 12:58:55,345 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-10.0\OH_sensitivity.png
+2025-07-16 12:58:55,345 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-5.0 -> 物种 OH
+2025-07-16 12:58:55,350 - INFO - 输入温度: 1390.0
+2025-07-16 12:59:03,159 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-5.0\OH_sensitivity.png
+2025-07-16 12:59:03,160 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-11.0 -> 物种 OH
+2025-07-16 12:59:03,164 - INFO - 输入温度: 1414.875
+2025-07-16 12:59:10,870 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-11.0\OH_sensitivity.png
+2025-07-16 12:59:10,871 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-11.5 -> 物种 OH
+2025-07-16 12:59:10,875 - INFO - 输入温度: 1437.395
+2025-07-16 12:59:18,451 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-11.5\OH_sensitivity.png
+2025-07-16 12:59:18,451 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-12.0 -> 物种 OH
+2025-07-16 12:59:18,456 - INFO - 输入温度: 1461.702
+2025-07-16 12:59:26,103 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-12.0\OH_sensitivity.png
+2025-07-16 12:59:26,104 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-12.5 -> 物种 OH
+2025-07-16 12:59:26,108 - INFO - 输入温度: 1477.12
+2025-07-16 12:59:33,915 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-12.5\OH_sensitivity.png
+2025-07-16 12:59:34,943 - INFO - 跨工况敏感性对比柱状图已生成: C:\Users\14680\Desktop\article prepare\program\result2\0.30\OH_sensitivity_comparison_top8_bar_vertical.png
+2025-07-16 13:03:09,269 - INFO - 开始批量敏感性分析任务
+2025-07-16 13:03:09,270 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-0 -> 物种 OH
+2025-07-16 13:03:09,277 - INFO - 输入温度: 1390.0
+2025-07-16 13:03:17,665 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-0\OH_sensitivity.png
+2025-07-16 13:03:17,666 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-10 -> 物种 OH
+2025-07-16 13:03:17,671 - INFO - 输入温度: 1390.0
+2025-07-16 13:03:25,657 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-10\OH_sensitivity.png
+2025-07-16 13:03:25,658 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-11 -> 物种 OH
+2025-07-16 13:03:25,662 - INFO - 输入温度: 1414.8890000000001
+2025-07-16 13:03:33,441 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-11\OH_sensitivity.png
+2025-07-16 13:03:33,441 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-11.5 -> 物种 OH
+2025-07-16 13:03:33,446 - INFO - 输入温度: 1437.432
+2025-07-16 13:03:41,657 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-11.5\OH_sensitivity.png
+2025-07-16 13:03:41,657 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-12 -> 物种 OH
+2025-07-16 13:03:41,662 - INFO - 输入温度: 1461.6770000000001
+2025-07-16 13:03:49,221 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-12\OH_sensitivity.png
+2025-07-16 13:03:49,222 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-12.5 -> 物种 OH
+2025-07-16 13:03:49,231 - INFO - 输入温度: 1477.0819999999999
+2025-07-16 13:03:57,179 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-12.5\OH_sensitivity.png
+2025-07-16 13:03:57,179 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-5 -> 物种 OH
+2025-07-16 13:03:57,184 - INFO - 输入温度: 1390.0
+2025-07-16 13:04:09,080 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-5\OH_sensitivity.png
+2025-07-16 13:04:10,799 - INFO - 跨工况敏感性对比柱状图已生成: C:\Users\14680\Desktop\article prepare\program\result2\0.25\OH_sensitivity_comparison_top8_bar_vertical.png
+2025-07-16 13:06:31,363 - INFO - 开始批量敏感性分析任务
+2025-07-16 13:06:31,363 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-0.0 -> 物种 OH
+2025-07-16 13:06:31,369 - INFO - 输入温度: 1390.0
+2025-07-16 13:06:41,679 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-0.0\OH_sensitivity.png
+2025-07-16 13:06:41,679 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-10.0 -> 物种 OH
+2025-07-16 13:06:41,689 - INFO - 输入温度: 1390.0
+2025-07-16 13:06:56,189 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-10.0\OH_sensitivity.png
+2025-07-16 13:06:56,189 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-11.0 -> 物种 OH
+2025-07-16 13:06:56,204 - INFO - 输入温度: 1414.8890000000001
+2025-07-16 13:07:10,587 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-11.0\OH_sensitivity.png
+2025-07-16 13:07:10,587 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-11.5 -> 物种 OH
+2025-07-16 13:07:10,596 - INFO - 输入温度: 1437.432
+2025-07-16 13:07:25,295 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-11.5\OH_sensitivity.png
+2025-07-16 13:07:25,295 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-12.0 -> 物种 OH
+2025-07-16 13:07:25,303 - INFO - 输入温度: 1461.6770000000001
+2025-07-16 13:07:37,758 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-12.0\OH_sensitivity.png
+2025-07-16 13:07:37,758 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-12.5 -> 物种 OH
+2025-07-16 13:07:37,761 - INFO - 输入温度: 1477.0819999999999
+2025-07-16 13:07:44,863 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-12.5\OH_sensitivity.png
+2025-07-16 13:07:44,863 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-5.0 -> 物种 OH
+2025-07-16 13:07:44,868 - INFO - 输入温度: 1390.0
+2025-07-16 13:07:52,416 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-5.0\OH_sensitivity.png
+2025-07-16 13:07:53,425 - INFO - 跨工况敏感性对比柱状图已生成: C:\Users\14680\Desktop\article prepare\program\result2\0.25\OH_sensitivity_comparison_top8_bar_vertical.png
+2025-07-16 13:12:44,344 - INFO - 开始批量敏感性分析任务
+2025-07-16 13:12:44,344 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-0.0 -> 物种 OH
+2025-07-16 13:12:44,351 - INFO - 输入温度: 1390.0
+2025-07-16 13:12:52,322 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-0.0\OH_sensitivity.png
+2025-07-16 13:12:52,322 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-10.0 -> 物种 OH
+2025-07-16 13:12:52,328 - INFO - 输入温度: 1390.0
+2025-07-16 13:12:59,945 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-10.0\OH_sensitivity.png
+2025-07-16 13:12:59,946 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-11.0 -> 物种 OH
+2025-07-16 13:12:59,949 - INFO - 输入温度: 1414.8890000000001
+2025-07-16 13:13:07,311 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-11.0\OH_sensitivity.png
+2025-07-16 13:13:07,311 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-11.5 -> 物种 OH
+2025-07-16 13:13:07,314 - INFO - 输入温度: 1437.432
+2025-07-16 13:13:15,975 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-11.5\OH_sensitivity.png
+2025-07-16 13:13:15,976 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-12.0 -> 物种 OH
+2025-07-16 13:13:15,979 - INFO - 输入温度: 1461.6770000000001
+2025-07-16 13:13:22,844 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-12.0\OH_sensitivity.png
+2025-07-16 13:13:22,845 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-12.5 -> 物种 OH
+2025-07-16 13:13:22,849 - INFO - 输入温度: 1477.0819999999999
+2025-07-16 13:13:30,299 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-12.5\OH_sensitivity.png
+2025-07-16 13:13:30,299 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-5.0 -> 物种 OH
+2025-07-16 13:13:30,305 - INFO - 输入温度: 1390.0
+2025-07-16 13:13:38,189 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-5.0\OH_sensitivity.png
+2025-07-16 13:13:39,047 - INFO - 跨工况敏感性对比柱状图已生成: C:\Users\14680\Desktop\article prepare\program\result2\0.25\OH_sensitivity_comparison_top8_bar_vertical.png
+2025-07-16 13:14:16,182 - INFO - 开始批量敏感性分析任务
+2025-07-16 13:14:16,183 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-0.0 -> 物种 OH
+2025-07-16 13:14:16,191 - INFO - 输入温度: 1390.0
+2025-07-16 13:14:24,356 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-0.0\OH_sensitivity.png
+2025-07-16 13:14:24,356 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-10.0 -> 物种 OH
+2025-07-16 13:14:24,360 - INFO - 输入温度: 1390.0
+2025-07-16 13:14:32,178 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-10.0\OH_sensitivity.png
+2025-07-16 13:14:32,178 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-5.0 -> 物种 OH
+2025-07-16 13:14:32,183 - INFO - 输入温度: 1390.0
+2025-07-16 13:14:40,060 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-5.0\OH_sensitivity.png
+2025-07-16 13:14:40,060 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-11.0 -> 物种 OH
+2025-07-16 13:14:40,065 - INFO - 输入温度: 1414.875
+2025-07-16 13:14:47,765 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-11.0\OH_sensitivity.png
+2025-07-16 13:14:47,765 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-11.5 -> 物种 OH
+2025-07-16 13:14:47,769 - INFO - 输入温度: 1437.395
+2025-07-16 13:14:55,359 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-11.5\OH_sensitivity.png
+2025-07-16 13:14:55,359 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-12.0 -> 物种 OH
+2025-07-16 13:14:55,365 - INFO - 输入温度: 1461.6970000000001
+2025-07-16 13:15:02,856 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-12.0\OH_sensitivity.png
+2025-07-16 13:15:02,857 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-12.5 -> 物种 OH
+2025-07-16 13:15:02,860 - INFO - 输入温度: 1477.12
+2025-07-16 13:15:10,489 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-12.5\OH_sensitivity.png
+2025-07-16 13:15:11,458 - INFO - 跨工况敏感性对比柱状图已生成: C:\Users\14680\Desktop\article prepare\program\result2\0.30\OH_sensitivity_comparison_top8_bar_vertical.png
+2025-07-16 13:19:07,472 - INFO - 开始批量敏感性分析任务
+2025-07-16 13:19:07,472 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-0.0 -> 物种 OH
+2025-07-16 13:19:07,482 - INFO - 输入温度: 1390.0
+2025-07-16 13:19:15,839 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-0.0\OH_sensitivity.png
+2025-07-16 13:19:15,839 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-10.0 -> 物种 OH
+2025-07-16 13:19:15,844 - INFO - 输入温度: 1390.0
+2025-07-16 13:19:23,788 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-10.0\OH_sensitivity.png
+2025-07-16 13:19:23,788 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-11.0 -> 物种 OH
+2025-07-16 13:19:23,793 - INFO - 输入温度: 1414.8890000000001
+2025-07-16 13:19:31,584 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-11.0\OH_sensitivity.png
+2025-07-16 13:19:31,585 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-11.5 -> 物种 OH
+2025-07-16 13:19:31,589 - INFO - 输入温度: 1437.432
+2025-07-16 13:19:42,453 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-11.5\OH_sensitivity.png
+2025-07-16 13:19:42,453 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-12.0 -> 物种 OH
+2025-07-16 13:19:42,463 - INFO - 输入温度: 1461.6770000000001
+2025-07-16 13:19:56,872 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-12.0\OH_sensitivity.png
+2025-07-16 13:19:56,872 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-12.5 -> 物种 OH
+2025-07-16 13:19:56,881 - INFO - 输入温度: 1477.0819999999999
+2025-07-16 13:20:11,842 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-12.5\OH_sensitivity.png
+2025-07-16 13:20:11,842 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-5.0 -> 物种 OH
+2025-07-16 13:20:11,854 - INFO - 输入温度: 1390.0
+2025-07-16 13:20:28,238 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-5.0\OH_sensitivity.png
+2025-07-16 13:20:30,063 - INFO - 跨工况敏感性对比柱状图已生成: C:\Users\14680\Desktop\article prepare\program\result2\0.25\OH_sensitivity_comparison_top8_bar_vertical.png
+2025-07-16 13:23:56,266 - INFO - 开始批量敏感性分析任务
+2025-07-16 13:23:56,268 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-0.0 -> 物种 OH
+2025-07-16 13:23:56,276 - INFO - 输入温度: 1390.0
+2025-07-16 13:24:04,245 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-0.0\OH_sensitivity.png
+2025-07-16 13:24:04,245 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-10.0 -> 物种 OH
+2025-07-16 13:24:04,250 - INFO - 输入温度: 1390.0
+2025-07-16 13:24:11,933 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-10.0\OH_sensitivity.png
+2025-07-16 13:24:11,933 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-11.0 -> 物种 OH
+2025-07-16 13:24:11,938 - INFO - 输入温度: 1414.897
+2025-07-16 13:24:20,136 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-11.0\OH_sensitivity.png
+2025-07-16 13:24:20,137 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-11.5 -> 物种 OH
+2025-07-16 13:24:20,142 - INFO - 输入温度: 1439.115
+2025-07-16 13:24:28,557 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-11.5\OH_sensitivity.png
+2025-07-16 13:24:28,558 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-12.0 -> 物种 OH
+2025-07-16 13:24:28,562 - INFO - 输入温度: 1461.737
+2025-07-16 13:24:36,781 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-12.0\OH_sensitivity.png
+2025-07-16 13:24:36,781 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-12.5 -> 物种 OH
+2025-07-16 13:24:36,786 - INFO - 输入温度: 1477.1100000000001
+2025-07-16 13:24:44,590 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-12.5\OH_sensitivity.png
+2025-07-16 13:24:44,591 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-5.0 -> 物种 OH
+2025-07-16 13:24:44,595 - INFO - 输入温度: 1390.0
+2025-07-16 13:24:52,737 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-5.0\OH_sensitivity.png
+2025-07-16 13:24:53,748 - INFO - 跨工况敏感性对比柱状图已生成: C:\Users\14680\Desktop\article prepare\program\result2\0.20\OH_sensitivity_comparison_top8_bar_vertical.png
+2025-07-16 13:30:19,863 - INFO - 开始批量敏感性分析任务
+2025-07-16 13:30:19,864 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-0.0 -> 物种 NO
+2025-07-16 13:30:19,871 - INFO - 输入温度: 1390.0
+2025-07-16 13:30:28,151 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-0.0\NO_sensitivity.png
+2025-07-16 13:30:28,151 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-10.0 -> 物种 NO
+2025-07-16 13:30:28,156 - INFO - 输入温度: 1390.0
+2025-07-16 13:30:36,004 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-10.0\NO_sensitivity.png
+2025-07-16 13:30:36,004 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-11.0 -> 物种 NO
+2025-07-16 13:30:36,009 - INFO - 输入温度: 1414.897
+2025-07-16 13:30:44,110 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-11.0\NO_sensitivity.png
+2025-07-16 13:30:44,110 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-11.5 -> 物种 NO
+2025-07-16 13:30:44,114 - INFO - 输入温度: 1439.115
+2025-07-16 13:30:52,305 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-11.5\NO_sensitivity.png
+2025-07-16 13:30:52,306 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-12.0 -> 物种 NO
+2025-07-16 13:30:52,309 - INFO - 输入温度: 1461.737
+2025-07-16 13:31:00,414 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-12.0\NO_sensitivity.png
+2025-07-16 13:31:00,415 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-12.5 -> 物种 NO
+2025-07-16 13:31:00,419 - INFO - 输入温度: 1477.1100000000001
+2025-07-16 13:31:08,281 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-12.5\NO_sensitivity.png
+2025-07-16 13:31:08,282 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-5.0 -> 物种 NO
+2025-07-16 13:31:08,291 - INFO - 输入温度: 1390.0
+2025-07-16 13:31:16,461 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-5.0\NO_sensitivity.png
+2025-07-16 13:31:17,463 - INFO - 跨工况敏感性对比柱状图已生成: C:\Users\14680\Desktop\article prepare\program\result2\0.20\NO_sensitivity_comparison_top8_bar_vertical.png
+2025-07-16 13:39:41,098 - INFO - 开始批量敏感性分析任务
+2025-07-16 13:39:41,098 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-0.0 -> 物种 NO
+2025-07-16 13:39:41,104 - INFO - 输入温度: 1390.0
+2025-07-16 13:39:48,562 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-0.0\NO_sensitivity.png
+2025-07-16 13:39:48,562 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-10.0 -> 物种 NO
+2025-07-16 13:39:48,566 - INFO - 输入温度: 1390.0
+2025-07-16 13:39:55,799 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-10.0\NO_sensitivity.png
+2025-07-16 13:39:55,799 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-11.0 -> 物种 NO
+2025-07-16 13:39:55,803 - INFO - 输入温度: 1414.8890000000001
+2025-07-16 13:40:02,792 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-11.0\NO_sensitivity.png
+2025-07-16 13:40:02,793 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-11.5 -> 物种 NO
+2025-07-16 13:40:02,797 - INFO - 输入温度: 1437.432
+2025-07-16 13:40:10,385 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-11.5\NO_sensitivity.png
+2025-07-16 13:40:10,386 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-12.0 -> 物种 NO
+2025-07-16 13:40:10,390 - INFO - 输入温度: 1461.6770000000001
+2025-07-16 13:40:17,221 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-12.0\NO_sensitivity.png
+2025-07-16 13:40:17,222 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-12.5 -> 物种 NO
+2025-07-16 13:40:17,226 - INFO - 输入温度: 1477.0819999999999
+2025-07-16 13:40:24,341 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-12.5\NO_sensitivity.png
+2025-07-16 13:40:24,341 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-5.0 -> 物种 NO
+2025-07-16 13:40:24,345 - INFO - 输入温度: 1390.0
+2025-07-16 13:40:31,806 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-5.0\NO_sensitivity.png
+2025-07-16 13:40:32,672 - INFO - 跨工况敏感性对比柱状图已生成: C:\Users\14680\Desktop\article prepare\program\result2\0.25\NO_sensitivity_comparison_top8_bar_vertical.png
+2025-07-16 13:41:18,276 - INFO - 开始批量敏感性分析任务
+2025-07-16 13:41:18,276 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-0.0 -> 物种 NO
+2025-07-16 13:41:18,282 - INFO - 输入温度: 1390.0
+2025-07-16 13:41:28,463 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-0.0\NO_sensitivity.png
+2025-07-16 13:41:28,463 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-10.0 -> 物种 NO
+2025-07-16 13:41:28,479 - INFO - 输入温度: 1390.0
+2025-07-16 13:41:42,436 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-10.0\NO_sensitivity.png
+2025-07-16 13:41:42,436 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-5.0 -> 物种 NO
+2025-07-16 13:41:42,446 - INFO - 输入温度: 1390.0
+2025-07-16 13:41:56,818 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-5.0\NO_sensitivity.png
+2025-07-16 13:41:56,818 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-11.0 -> 物种 NO
+2025-07-16 13:41:56,829 - INFO - 输入温度: 1414.875
+2025-07-16 13:42:10,589 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-11.0\NO_sensitivity.png
+2025-07-16 13:42:10,589 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-11.5 -> 物种 NO
+2025-07-16 13:42:10,598 - INFO - 输入温度: 1437.395
+2025-07-16 13:42:24,249 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-11.5\NO_sensitivity.png
+2025-07-16 13:42:24,250 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-12.0 -> 物种 NO
+2025-07-16 13:42:24,259 - INFO - 输入温度: 1461.6970000000001
+2025-07-16 13:42:37,389 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-12.0\NO_sensitivity.png
+2025-07-16 13:42:37,389 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-12.5 -> 物种 NO
+2025-07-16 13:42:37,398 - INFO - 输入温度: 1477.12
+2025-07-16 13:42:50,891 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-12.5\NO_sensitivity.png
+2025-07-16 13:42:52,471 - INFO - 跨工况敏感性对比柱状图已生成: C:\Users\14680\Desktop\article prepare\program\result2\0.30\NO_sensitivity_comparison_top8_bar_vertical.png
+2025-07-16 14:09:53,281 - INFO - 开始批量敏感性分析任务
+2025-07-16 14:09:53,281 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-0.0 -> 物种 NO
+2025-07-16 14:09:53,289 - INFO - 输入温度: 1390.0
+2025-07-16 14:10:01,485 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-0.0\NO_sensitivity.png
+2025-07-16 14:10:01,485 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-10.0 -> 物种 NO
+2025-07-16 14:10:01,494 - INFO - 输入温度: 1390.0
+2025-07-16 14:10:09,291 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-10.0\NO_sensitivity.png
+2025-07-16 14:10:09,291 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-11.0 -> 物种 NO
+2025-07-16 14:10:09,296 - INFO - 输入温度: 1414.897
+2025-07-16 14:10:17,679 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-11.0\NO_sensitivity.png
+2025-07-16 14:10:17,679 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-11.5 -> 物种 NO
+2025-07-16 14:10:17,684 - INFO - 输入温度: 1439.115
+2025-07-16 14:10:25,946 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-11.5\NO_sensitivity.png
+2025-07-16 14:10:25,946 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-12.0 -> 物种 NO
+2025-07-16 14:10:25,950 - INFO - 输入温度: 1461.737
+2025-07-16 14:10:33,919 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-12.0\NO_sensitivity.png
+2025-07-16 14:10:33,920 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-12.5 -> 物种 NO
+2025-07-16 14:10:33,924 - INFO - 输入温度: 1477.1100000000001
+2025-07-16 14:10:41,730 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-12.5\NO_sensitivity.png
+2025-07-16 14:10:41,730 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-5.0 -> 物种 NO
+2025-07-16 14:10:41,736 - INFO - 输入温度: 1390.0
+2025-07-16 14:10:49,794 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-5.0\NO_sensitivity.png
+2025-07-16 14:10:50,859 - INFO - 跨工况敏感性对比柱状图已生成: C:\Users\14680\Desktop\article prepare\program\result2\0.20\NO_sensitivity_comparison_top8_bar_vertical.png
+2025-07-16 14:34:58,443 - INFO - 开始批量敏感性分析任务
+2025-07-16 14:34:58,443 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-0.0 -> 物种 NO
+2025-07-16 14:34:58,450 - INFO - 输入温度: 1390.0
+2025-07-16 14:35:05,789 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-0.0\NO_sensitivity.png
+2025-07-16 14:35:05,789 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-10.0 -> 物种 NO
+2025-07-16 14:35:05,795 - INFO - 输入温度: 1390.0
+2025-07-16 14:35:12,778 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-10.0\NO_sensitivity.png
+2025-07-16 14:35:12,778 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-11.0 -> 物种 NO
+2025-07-16 14:35:12,782 - INFO - 输入温度: 1414.897
+2025-07-16 14:35:20,012 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-11.0\NO_sensitivity.png
+2025-07-16 14:35:20,012 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-11.5 -> 物种 NO
+2025-07-16 14:35:20,016 - INFO - 输入温度: 1439.115
+2025-07-16 14:35:27,404 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-11.5\NO_sensitivity.png
+2025-07-16 14:35:27,404 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-12.0 -> 物种 NO
+2025-07-16 14:35:27,408 - INFO - 输入温度: 1461.737
+2025-07-16 14:35:35,144 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-12.0\NO_sensitivity.png
+2025-07-16 14:35:35,144 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-12.5 -> 物种 NO
+2025-07-16 14:35:35,151 - INFO - 输入温度: 1477.1100000000001
+2025-07-16 14:35:46,899 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-12.5\NO_sensitivity.png
+2025-07-16 14:35:46,899 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-5.0 -> 物种 NO
+2025-07-16 14:35:46,908 - INFO - 输入温度: 1390.0
+2025-07-16 14:35:58,558 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-5.0\NO_sensitivity.png
+2025-07-16 14:35:59,804 - INFO - 跨工况敏感性对比柱状图已生成: C:\Users\14680\Desktop\article prepare\program\result2\0.20\NO_sensitivity_comparison_top8_bar_vertical.png
+2025-07-16 14:37:05,325 - INFO - 开始批量敏感性分析任务
+2025-07-16 14:37:05,326 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-0.0 -> 物种 NO
+2025-07-16 14:37:05,334 - INFO - 输入温度: 1390.0
+2025-07-16 14:37:13,121 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-0.0\NO_sensitivity.png
+2025-07-16 14:37:13,121 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-10.0 -> 物种 NO
+2025-07-16 14:37:13,127 - INFO - 输入温度: 1390.0
+2025-07-16 14:37:20,965 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-10.0\NO_sensitivity.png
+2025-07-16 14:37:20,966 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-11.0 -> 物种 NO
+2025-07-16 14:37:20,970 - INFO - 输入温度: 1414.8890000000001
+2025-07-16 14:37:28,082 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-11.0\NO_sensitivity.png
+2025-07-16 14:37:28,082 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-11.5 -> 物种 NO
+2025-07-16 14:37:28,088 - INFO - 输入温度: 1437.432
+2025-07-16 14:37:36,096 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-11.5\NO_sensitivity.png
+2025-07-16 14:37:36,096 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-12.0 -> 物种 NO
+2025-07-16 14:37:36,101 - INFO - 输入温度: 1461.666
+2025-07-16 14:37:44,278 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-12.0\NO_sensitivity.png
+2025-07-16 14:37:44,278 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-12.5 -> 物种 NO
+2025-07-16 14:37:44,284 - INFO - 输入温度: 1477.0819999999999
+2025-07-16 14:37:52,137 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-12.5\NO_sensitivity.png
+2025-07-16 14:37:52,138 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-5.0 -> 物种 NO
+2025-07-16 14:37:52,142 - INFO - 输入温度: 1390.0
+2025-07-16 14:38:00,601 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-5.0\NO_sensitivity.png
+2025-07-16 14:38:01,664 - INFO - 跨工况敏感性对比柱状图已生成: C:\Users\14680\Desktop\article prepare\program\result2\0.25\NO_sensitivity_comparison_top8_bar_vertical.png
+2025-07-16 14:41:01,085 - INFO - 开始批量敏感性分析任务
+2025-07-16 14:41:01,085 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-0.0 -> 物种 NO
+2025-07-16 14:41:01,095 - INFO - 输入温度: 1390.0
+2025-07-16 14:41:11,735 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-0.0\NO_sensitivity.png
+2025-07-16 14:41:11,735 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-10.0 -> 物种 NO
+2025-07-16 14:41:11,746 - INFO - 输入温度: 1390.0
+2025-07-16 14:41:25,906 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-10.0\NO_sensitivity.png
+2025-07-16 14:41:25,907 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-5.0 -> 物种 NO
+2025-07-16 14:41:25,917 - INFO - 输入温度: 1390.0
+2025-07-16 14:41:40,158 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-5.0\NO_sensitivity.png
+2025-07-16 14:41:40,160 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-11.0 -> 物种 NO
+2025-07-16 14:41:40,169 - INFO - 输入温度: 1414.875
+2025-07-16 14:41:54,000 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-11.0\NO_sensitivity.png
+2025-07-16 14:41:54,000 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-11.5 -> 物种 NO
+2025-07-16 14:41:54,006 - INFO - 输入温度: 1437.395
+2025-07-16 14:42:01,505 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-11.5\NO_sensitivity.png
+2025-07-16 14:42:01,506 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-12.0 -> 物种 NO
+2025-07-16 14:42:01,510 - INFO - 输入温度: 1461.6970000000001
+2025-07-16 14:42:08,955 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-12.0\NO_sensitivity.png
+2025-07-16 14:42:08,955 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-12.5 -> 物种 NO
+2025-07-16 14:42:08,960 - INFO - 输入温度: 1477.12
+2025-07-16 14:42:16,414 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-12.5\NO_sensitivity.png
+2025-07-16 14:42:17,344 - INFO - 跨工况敏感性对比柱状图已生成: C:\Users\14680\Desktop\article prepare\program\result2\0.30\NO_sensitivity_comparison_top8_bar_vertical.png
+2025-07-16 14:56:50,601 - INFO - 开始批量敏感性分析任务
+2025-07-16 14:56:50,602 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-0.0 -> 物种 OH
+2025-07-16 14:56:50,608 - INFO - 输入温度: 1390.0
+2025-07-16 14:56:57,500 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-0.0\OH_sensitivity.png
+2025-07-16 14:56:57,501 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-10.0 -> 物种 OH
+2025-07-16 14:56:57,505 - INFO - 输入温度: 1390.0
+2025-07-16 14:57:04,235 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-10.0\OH_sensitivity.png
+2025-07-16 14:57:04,235 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-11.0 -> 物种 OH
+2025-07-16 14:57:04,239 - INFO - 输入温度: 1414.897
+2025-07-16 14:57:11,246 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-11.0\OH_sensitivity.png
+2025-07-16 14:57:11,246 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-11.5 -> 物种 OH
+2025-07-16 14:57:11,250 - INFO - 输入温度: 1439.115
+2025-07-16 14:57:18,415 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-11.5\OH_sensitivity.png
+2025-07-16 14:57:18,415 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-12.0 -> 物种 OH
+2025-07-16 14:57:18,419 - INFO - 输入温度: 1461.737
+2025-07-16 14:57:25,313 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-12.0\OH_sensitivity.png
+2025-07-16 14:57:25,313 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-12.5 -> 物种 OH
+2025-07-16 14:57:25,329 - INFO - 输入温度: 1477.1100000000001
+2025-07-16 14:57:31,906 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-12.5\OH_sensitivity.png
+2025-07-16 14:57:31,907 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-5.0 -> 物种 OH
+2025-07-16 14:57:31,911 - INFO - 输入温度: 1390.0
+2025-07-16 14:57:38,726 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.20\0.20-0.7-5.0\OH_sensitivity.png
+2025-07-16 14:57:39,565 - INFO - 跨工况敏感性对比柱状图已生成: C:\Users\14680\Desktop\article prepare\program\result2\0.20\OH_sensitivity_comparison_top8_bar_vertical.png
+2025-07-16 14:59:40,320 - INFO - 开始批量敏感性分析任务
+2025-07-16 14:59:40,322 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-0.0 -> 物种 OH
+2025-07-16 14:59:40,328 - INFO - 输入温度: 1390.0
+2025-07-16 14:59:48,262 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-0.0\OH_sensitivity.png
+2025-07-16 14:59:48,263 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-10.0 -> 物种 OH
+2025-07-16 14:59:48,267 - INFO - 输入温度: 1390.0
+2025-07-16 14:59:55,517 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-10.0\OH_sensitivity.png
+2025-07-16 14:59:55,518 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-11.0 -> 物种 OH
+2025-07-16 14:59:55,522 - INFO - 输入温度: 1414.8890000000001
+2025-07-16 15:00:02,534 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-11.0\OH_sensitivity.png
+2025-07-16 15:00:02,534 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-11.5 -> 物种 OH
+2025-07-16 15:00:02,539 - INFO - 输入温度: 1437.432
+2025-07-16 15:00:10,189 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-11.5\OH_sensitivity.png
+2025-07-16 15:00:10,190 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-12.0 -> 物种 OH
+2025-07-16 15:00:10,194 - INFO - 输入温度: 1461.666
+2025-07-16 15:00:17,469 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-12.0\OH_sensitivity.png
+2025-07-16 15:00:17,470 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-12.5 -> 物种 OH
+2025-07-16 15:00:17,474 - INFO - 输入温度: 1477.0819999999999
+2025-07-16 15:00:28,214 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-12.5\OH_sensitivity.png
+2025-07-16 15:00:28,214 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-5.0 -> 物种 OH
+2025-07-16 15:00:28,224 - INFO - 输入温度: 1390.0
+2025-07-16 15:00:43,134 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.25\0.25-0.7-5.0\OH_sensitivity.png
+2025-07-16 15:00:44,700 - INFO - 跨工况敏感性对比柱状图已生成: C:\Users\14680\Desktop\article prepare\program\result2\0.25\OH_sensitivity_comparison_top8_bar_vertical.png
+2025-07-16 15:01:43,814 - INFO - 开始批量敏感性分析任务
+2025-07-16 15:01:43,815 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-0.0 -> 物种 OH
+2025-07-16 15:01:43,821 - INFO - 输入温度: 1390.0
+2025-07-16 15:01:50,696 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-0.0\OH_sensitivity.png
+2025-07-16 15:01:50,696 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-10.0 -> 物种 OH
+2025-07-16 15:01:50,700 - INFO - 输入温度: 1390.0
+2025-07-16 15:01:57,448 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-10.0\OH_sensitivity.png
+2025-07-16 15:01:57,449 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-5.0 -> 物种 OH
+2025-07-16 15:01:57,453 - INFO - 输入温度: 1390.0
+2025-07-16 15:02:04,235 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.3-0.7-5.0\OH_sensitivity.png
+2025-07-16 15:02:04,235 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-11.0 -> 物种 OH
+2025-07-16 15:02:04,239 - INFO - 输入温度: 1414.875
+2025-07-16 15:02:10,935 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-11.0\OH_sensitivity.png
+2025-07-16 15:02:10,935 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-11.5 -> 物种 OH
+2025-07-16 15:02:10,939 - INFO - 输入温度: 1437.395
+2025-07-16 15:02:17,634 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-11.5\OH_sensitivity.png
+2025-07-16 15:02:17,634 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-12.0 -> 物种 OH
+2025-07-16 15:02:17,638 - INFO - 输入温度: 1461.6970000000001
+2025-07-16 15:02:24,146 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-12.0\OH_sensitivity.png
+2025-07-16 15:02:24,146 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-12.5 -> 物种 OH
+2025-07-16 15:02:24,150 - INFO - 输入温度: 1477.12
+2025-07-16 15:02:31,041 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result2\0.30\0.30-0.7-12.5\OH_sensitivity.png
+2025-07-16 15:02:31,979 - INFO - 跨工况敏感性对比柱状图已生成: C:\Users\14680\Desktop\article prepare\program\result2\0.30\OH_sensitivity_comparison_top8_bar_vertical.png
+2025-07-16 21:49:35,964 - INFO - 开始批量敏感性分析任务
+2025-07-16 21:49:35,965 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result3\0kv\0.20-0.7-0.0 -> 物种 OH
+2025-07-16 21:49:35,980 - INFO - 输入温度: 1390.0
+2025-07-16 21:49:43,529 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result3\0kv\0.20-0.7-0.0\OH_sensitivity.png
+2025-07-16 21:49:43,529 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result3\0kv\0.25-0.7-0.0 -> 物种 OH
+2025-07-16 21:49:43,534 - INFO - 输入温度: 1390.0
+2025-07-16 21:49:50,843 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result3\0kv\0.25-0.7-0.0\OH_sensitivity.png
+2025-07-16 21:49:50,844 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result3\0kv\0.3-0.7-0.0 -> 物种 OH
+2025-07-16 21:49:50,848 - INFO - 输入温度: 1390.0
+2025-07-16 21:49:57,853 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result3\0kv\0.3-0.7-0.0\OH_sensitivity.png
+2025-07-16 21:49:59,080 - INFO - 跨工况敏感性对比柱状图已生成: C:\Users\14680\Desktop\article prepare\program\result3\0kv\OH_sensitivity_comparison_top8_bar_vertical.png
+2025-07-16 21:51:10,762 - INFO - 开始批量敏感性分析任务
+2025-07-16 21:51:10,762 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result3\12.5kv\0.20-0.7-12.5 -> 物种 OH
+2025-07-16 21:51:10,769 - INFO - 输入温度: 1477.1100000000001
+2025-07-16 21:51:18,019 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result3\12.5kv\0.20-0.7-12.5\OH_sensitivity.png
+2025-07-16 21:51:18,020 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result3\12.5kv\0.25-0.7-12.5 -> 物种 OH
+2025-07-16 21:51:18,026 - INFO - 输入温度: 1477.0819999999999
+2025-07-16 21:51:25,168 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result3\12.5kv\0.25-0.7-12.5\OH_sensitivity.png
+2025-07-16 21:51:25,168 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result3\12.5kv\0.30-0.7-12.5 -> 物种 OH
+2025-07-16 21:51:25,173 - INFO - 输入温度: 1477.12
+2025-07-16 21:51:32,380 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result3\12.5kv\0.30-0.7-12.5\OH_sensitivity.png
+2025-07-16 21:51:33,249 - INFO - 跨工况敏感性对比柱状图已生成: C:\Users\14680\Desktop\article prepare\program\result3\12.5kv\OH_sensitivity_comparison_top8_bar_vertical.png
+2025-07-16 21:54:26,378 - INFO - 开始批量敏感性分析任务
+2025-07-16 21:54:26,378 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result3\0kv\0.20-0.7-0.0 -> 物种 OH
+2025-07-16 21:54:26,385 - INFO - 输入温度: 1390.0
+2025-07-16 21:54:35,938 - INFO - 开始批量敏感性分析任务
+2025-07-16 21:54:35,939 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result3\0kv\0.20-0.7-0.0 -> 物种 NO
+2025-07-16 21:54:35,945 - INFO - 输入温度: 1390.0
+2025-07-16 21:54:43,366 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result3\0kv\0.20-0.7-0.0\NO_sensitivity.png
+2025-07-16 21:54:43,367 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result3\0kv\0.25-0.7-0.0 -> 物种 NO
+2025-07-16 21:54:43,370 - INFO - 输入温度: 1390.0
+2025-07-16 21:54:50,914 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result3\0kv\0.25-0.7-0.0\NO_sensitivity.png
+2025-07-16 21:54:50,914 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result3\0kv\0.3-0.7-0.0 -> 物种 NO
+2025-07-16 21:54:50,918 - INFO - 输入温度: 1390.0
+2025-07-16 21:54:58,039 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result3\0kv\0.3-0.7-0.0\NO_sensitivity.png
+2025-07-16 21:54:58,918 - INFO - 跨工况敏感性对比柱状图已生成: C:\Users\14680\Desktop\article prepare\program\result3\0kv\NO_sensitivity_comparison_top8_bar_vertical.png
+2025-07-16 21:55:51,535 - INFO - 开始批量敏感性分析任务
+2025-07-16 21:55:51,535 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result3\12.5kv\0.20-0.7-12.5 -> 物种 NO
+2025-07-16 21:55:51,542 - INFO - 输入温度: 1477.1100000000001
+2025-07-16 21:55:59,120 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result3\12.5kv\0.20-0.7-12.5\NO_sensitivity.png
+2025-07-16 21:55:59,120 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result3\12.5kv\0.25-0.7-12.5 -> 物种 NO
+2025-07-16 21:55:59,125 - INFO - 输入温度: 1477.0819999999999
+2025-07-16 21:56:06,264 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result3\12.5kv\0.25-0.7-12.5\NO_sensitivity.png
+2025-07-16 21:56:06,264 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result3\12.5kv\0.30-0.7-12.5 -> 物种 NO
+2025-07-16 21:56:06,268 - INFO - 输入温度: 1477.12
+2025-07-16 21:56:13,197 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result3\12.5kv\0.30-0.7-12.5\NO_sensitivity.png
+2025-07-16 21:56:14,109 - INFO - 跨工况敏感性对比柱状图已生成: C:\Users\14680\Desktop\article prepare\program\result3\12.5kv\NO_sensitivity_comparison_top8_bar_vertical.png
+2025-10-05 15:50:16,933 - INFO - 开始批量敏感性分析任务
+2025-10-05 15:50:16,934 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result4\0.3-0.7-12.0 -> 物种 NO
+2025-10-05 15:50:16,942 - INFO - 输入温度: 1461.6979999999999
+2025-10-05 15:50:24,745 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result4\0.3-0.7-12.0\NO_sensitivity.png
+2025-10-05 15:50:24,746 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result4\0.3-0.7-13.0 -> 物种 NO
+2025-10-05 15:50:24,750 - INFO - 输入温度: 1504.307
+2025-10-05 15:50:31,798 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result4\0.3-0.7-13.0\NO_sensitivity.png
+2025-10-05 15:50:31,799 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\result4\0.3-0.7-14.0 -> 物种 NO
+2025-10-05 15:50:31,803 - INFO - 输入温度: 1552.042
+2025-10-05 15:50:39,121 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\result4\0.3-0.7-14.0\NO_sensitivity.png
+2025-10-05 15:50:40,502 - INFO - 跨工况敏感性对比柱状图已生成: C:\Users\14680\Desktop\article prepare\program\result4\NO_sensitivity_comparison_top8_bar_vertical.png
+2025-10-05 16:08:03,821 - INFO - 开始批量敏感性分析任务
+2025-10-05 16:08:03,821 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\新建文件夹\0.3-11 -> 物种 NO
+2025-10-05 16:08:03,828 - INFO - 输入温度: 1419.251
+2025-10-05 16:08:11,501 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\新建文件夹\0.3-11\NO_sensitivity.png
+2025-10-05 16:08:11,502 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\新建文件夹\0.3-11.5 -> 物种 NO
+2025-10-05 16:08:11,506 - INFO - 输入温度: 1437.45
+2025-10-05 16:08:19,051 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\新建文件夹\0.3-11.5\NO_sensitivity.png
+2025-10-05 16:08:19,052 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\新建文件夹\0.3-12 -> 物种 NO
+2025-10-05 16:08:19,056 - INFO - 输入温度: 1461.6390000000001
+2025-10-05 16:08:26,041 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\新建文件夹\0.3-12\NO_sensitivity.png
+2025-10-05 16:08:26,043 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\新建文件夹\0.3-12.5 -> 物种 NO
+2025-10-05 16:08:26,047 - INFO - 输入温度: 1477.099
+2025-10-05 16:08:33,466 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\新建文件夹\0.3-12.5\NO_sensitivity.png
+2025-10-05 16:08:34,366 - INFO - 跨工况敏感性对比柱状图已生成: C:\Users\14680\Desktop\article prepare\program\新建文件夹\NO_sensitivity_comparison_top8_bar_vertical.png
+2025-10-05 16:09:31,830 - INFO - 开始批量敏感性分析任务
+2025-10-05 16:09:31,830 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\新建文件夹\0.3-11 -> 物种 NO
+2025-10-05 16:09:31,836 - INFO - 输入温度: 1419.251
+2025-10-05 16:09:39,413 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\新建文件夹\0.3-11\NO_sensitivity.png
+2025-10-05 16:09:39,413 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\新建文件夹\0.3-11.5 -> 物种 NO
+2025-10-05 16:09:39,417 - INFO - 输入温度: 1437.45
+2025-10-05 16:09:46,887 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\新建文件夹\0.3-11.5\NO_sensitivity.png
+2025-10-05 16:09:46,888 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\新建文件夹\0.3-12 -> 物种 NO
+2025-10-05 16:09:46,892 - INFO - 输入温度: 1461.6390000000001
+2025-10-05 16:09:53,916 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\新建文件夹\0.3-12\NO_sensitivity.png
+2025-10-05 16:09:53,917 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\新建文件夹\0.3-12.5 -> 物种 NO
+2025-10-05 16:09:53,920 - INFO - 输入温度: 1477.099
+2025-10-05 16:10:01,376 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\新建文件夹\0.3-12.5\NO_sensitivity.png
+2025-10-05 16:10:02,287 - INFO - 跨工况敏感性对比柱状图已生成: C:\Users\14680\Desktop\article prepare\program\新建文件夹\NO_sensitivity_comparison_top10_bar_vertical.png
+2025-10-05 16:10:51,414 - INFO - 开始批量敏感性分析任务
+2025-10-05 16:10:51,415 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\新建文件夹\0.3-11 -> 物种 NO
+2025-10-05 16:10:51,421 - INFO - 输入温度: 1419.251
+2025-10-05 16:10:59,175 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\新建文件夹\0.3-11\NO_sensitivity.png
+2025-10-05 16:10:59,175 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\新建文件夹\0.3-11.5 -> 物种 NO
+2025-10-05 16:10:59,180 - INFO - 输入温度: 1437.45
+2025-10-05 16:11:07,250 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\新建文件夹\0.3-11.5\NO_sensitivity.png
+2025-10-05 16:11:07,250 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\新建文件夹\0.3-12 -> 物种 NO
+2025-10-05 16:11:07,254 - INFO - 输入温度: 1461.6390000000001
+2025-10-05 16:11:18,482 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\新建文件夹\0.3-12\NO_sensitivity.png
+2025-10-05 16:11:18,482 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\新建文件夹\0.3-12.5 -> 物种 NO
+2025-10-05 16:11:18,486 - INFO - 输入温度: 1477.099
+2025-10-05 16:11:27,399 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\新建文件夹\0.3-12.5\NO_sensitivity.png
+2025-10-05 16:11:28,384 - INFO - 跨工况敏感性对比柱状图已生成: C:\Users\14680\Desktop\article prepare\program\新建文件夹\NO_sensitivity_comparison_top9_bar_vertical.png
+2025-10-05 16:11:56,332 - INFO - 开始批量敏感性分析任务
+2025-10-05 16:11:56,333 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\不同掺氢比2\0.20-12 -> 物种 NO
+2025-10-05 16:11:56,341 - INFO - 输入温度: 1461.6399999999999
+2025-10-05 16:12:03,755 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\不同掺氢比2\0.20-12\NO_sensitivity.png
+2025-10-05 16:12:03,756 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\不同掺氢比2\0.25-12 -> 物种 NO
+2025-10-05 16:12:03,761 - INFO - 输入温度: 1461.682
+2025-10-05 16:12:10,475 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\不同掺氢比2\0.25-12\NO_sensitivity.png
+2025-10-05 16:12:10,475 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\不同掺氢比2\0.30-12 -> 物种 NO
+2025-10-05 16:12:10,480 - INFO - 输入温度: 1461.6390000000001
+2025-10-05 16:12:17,223 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\不同掺氢比2\0.30-12\NO_sensitivity.png
+2025-10-05 16:12:18,105 - INFO - 跨工况敏感性对比柱状图已生成: C:\Users\14680\Desktop\article prepare\program\不同掺氢比2\NO_sensitivity_comparison_top8_bar_vertical.png
+2025-10-05 17:06:29,826 - INFO - 开始批量敏感性分析任务
+2025-10-05 17:06:29,827 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\不同掺氢比2\0.20-12 -> 物种 OH
+2025-10-05 17:06:29,833 - INFO - 输入温度: 1461.6399999999999
+2025-10-05 17:06:37,353 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\不同掺氢比2\0.20-12\OH_sensitivity.png
+2025-10-05 17:06:37,353 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\不同掺氢比2\0.25-12 -> 物种 OH
+2025-10-05 17:06:37,358 - INFO - 输入温度: 1461.682
+2025-10-05 17:06:44,216 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\不同掺氢比2\0.25-12\OH_sensitivity.png
+2025-10-05 17:06:44,217 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\不同掺氢比2\0.30-12 -> 物种 OH
+2025-10-05 17:06:44,223 - INFO - 输入温度: 1461.6390000000001
+2025-10-05 17:06:51,360 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\不同掺氢比2\0.30-12\OH_sensitivity.png
+2025-10-05 17:06:52,330 - INFO - 跨工况敏感性对比柱状图已生成: C:\Users\14680\Desktop\article prepare\program\不同掺氢比2\OH_sensitivity_comparison_top8_bar_vertical.png
+2025-10-05 17:08:55,345 - INFO - 开始批量敏感性分析任务
+2025-10-05 17:08:55,345 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\不同掺氢比2\0.20-12 -> 物种 OH
+2025-10-05 17:08:55,352 - INFO - 输入温度: 1461.6399999999999
+2025-10-05 17:09:02,366 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\不同掺氢比2\0.20-12\OH_sensitivity.png
+2025-10-05 17:09:02,366 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\不同掺氢比2\0.25-12 -> 物种 OH
+2025-10-05 17:09:02,371 - INFO - 输入温度: 1461.682
+2025-10-05 17:09:08,850 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\不同掺氢比2\0.25-12\OH_sensitivity.png
+2025-10-05 17:09:08,850 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\不同掺氢比2\0.30-12 -> 物种 OH
+2025-10-05 17:09:08,854 - INFO - 输入温度: 1461.6390000000001
+2025-10-05 17:09:15,603 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\不同掺氢比2\0.30-12\OH_sensitivity.png
+2025-10-05 17:09:16,521 - INFO - 跨工况敏感性对比柱状图已生成: C:\Users\14680\Desktop\article prepare\program\不同掺氢比2\OH_sensitivity_comparison_top10_bar_vertical.png
+2025-10-05 17:10:11,432 - INFO - 开始批量敏感性分析任务
+2025-10-05 17:10:11,433 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\新建文件夹\0.3-11 -> 物种 OH
+2025-10-05 17:10:11,439 - INFO - 输入温度: 1419.251
+2025-10-05 17:10:20,823 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\新建文件夹\0.3-11\OH_sensitivity.png
+2025-10-05 17:10:20,833 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\新建文件夹\0.3-11.5 -> 物种 OH
+2025-10-05 17:10:20,843 - INFO - 输入温度: 1437.45
+2025-10-05 17:10:36,081 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\新建文件夹\0.3-11.5\OH_sensitivity.png
+2025-10-05 17:10:36,081 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\新建文件夹\0.3-12 -> 物种 OH
+2025-10-05 17:10:36,089 - INFO - 输入温度: 1461.6390000000001
+2025-10-05 17:10:43,271 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\新建文件夹\0.3-12\OH_sensitivity.png
+2025-10-05 17:10:43,271 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\新建文件夹\0.3-12.5 -> 物种 OH
+2025-10-05 17:10:43,275 - INFO - 输入温度: 1477.099
+2025-10-05 17:10:50,602 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\新建文件夹\0.3-12.5\OH_sensitivity.png
+2025-10-05 17:10:51,418 - INFO - 跨工况敏感性对比柱状图已生成: C:\Users\14680\Desktop\article prepare\program\新建文件夹\OH_sensitivity_comparison_top8_bar_vertical.png
+2025-10-06 10:16:27,898 - INFO - 开始批量敏感性分析任务
+2025-10-06 10:16:27,898 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\不同掺氢比2\0.20-12 -> 物种 OH
+2025-10-06 10:16:27,906 - INFO - 输入温度: 1461.6399999999999
+2025-10-06 10:16:35,590 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\不同掺氢比2\0.20-12\OH_sensitivity.png
+2025-10-06 10:16:35,590 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\不同掺氢比2\0.25-12 -> 物种 OH
+2025-10-06 10:16:35,594 - INFO - 输入温度: 1461.682
+2025-10-06 10:16:42,632 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\不同掺氢比2\0.25-12\OH_sensitivity.png
+2025-10-06 10:16:42,633 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\不同掺氢比2\0.30-12 -> 物种 OH
+2025-10-06 10:16:42,637 - INFO - 输入温度: 1461.6390000000001
+2025-10-06 10:16:50,038 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\不同掺氢比2\0.30-12\OH_sensitivity.png
+2025-10-06 10:16:51,131 - INFO - 跨工况敏感性对比柱状图已生成: C:\Users\14680\Desktop\article prepare\program\不同掺氢比2\OH_sensitivity_comparison_top8_bar_vertical.png
+2025-10-06 10:17:50,967 - INFO - 开始批量敏感性分析任务
+2025-10-06 10:17:50,968 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\不同掺氢比2\0.20-12 -> 物种 OH
+2025-10-06 10:17:50,975 - INFO - 输入温度: 1961.6399999999999
+2025-10-06 10:17:57,175 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\不同掺氢比2\0.20-12\OH_sensitivity.png
+2025-10-06 10:17:57,175 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\不同掺氢比2\0.25-12 -> 物种 OH
+2025-10-06 10:17:57,181 - INFO - 输入温度: 1961.682
+2025-10-06 10:18:03,824 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\不同掺氢比2\0.25-12\OH_sensitivity.png
+2025-10-06 10:18:03,824 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\不同掺氢比2\0.30-12 -> 物种 OH
+2025-10-06 10:18:03,828 - INFO - 输入温度: 1961.6390000000001
+2025-10-06 10:18:10,095 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\不同掺氢比2\0.30-12\OH_sensitivity.png
+2025-10-06 10:18:11,019 - INFO - 跨工况敏感性对比柱状图已生成: C:\Users\14680\Desktop\article prepare\program\不同掺氢比2\OH_sensitivity_comparison_top8_bar_vertical.png
+2025-10-29 17:34:14,954 - INFO - 开始批量敏感性分析任务
+2025-10-29 17:34:14,956 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\不同掺氢比2\0.20-12 -> 物种 OH
+2025-10-29 17:34:14,963 - INFO - 输入温度: 1961.6399999999999
+2025-10-29 17:34:21,354 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\不同掺氢比2\0.20-12\OH_sensitivity.png
+2025-10-29 17:34:21,355 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\不同掺氢比2\0.25-12 -> 物种 OH
+2025-10-29 17:34:21,360 - INFO - 输入温度: 1961.682
+2025-10-29 17:34:28,310 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\不同掺氢比2\0.25-12\OH_sensitivity.png
+2025-10-29 17:34:28,313 - INFO - 开始敏感性分析：C:\Users\14680\Desktop\article prepare\program\不同掺氢比2\0.30-12 -> 物种 OH
+2025-10-29 17:34:28,317 - INFO - 输入温度: 1961.6390000000001
+2025-10-29 17:34:34,633 - INFO - 敏感性图已保存为: C:\Users\14680\Desktop\article prepare\program\不同掺氢比2\0.30-12\OH_sensitivity.png
+2025-10-29 17:34:35,675 - INFO - 跨工况敏感性对比柱状图已生成: C:\Users\14680\Desktop\article prepare\program\不同掺氢比2\OH_sensitivity_comparison_top8_bar_vertical.png

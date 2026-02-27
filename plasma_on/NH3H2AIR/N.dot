@@ -1,0 +1,206 @@
+digraph reaction_paths {
+center=1;
+s14 -> s13[fontname="Helvetica", penwidth=5.83, arrowsize=2.92, color="0.7, 0.646, 0.9"
+, label=" 0.146"];
+s13 -> s12[fontname="Helvetica", penwidth=4.77, arrowsize=2.38, color="0.7, 0.5, 0.9"
+, label=" 6.7e-07"];
+s13 -> s23[fontname="Helvetica", penwidth=5.33, arrowsize=2.66, color="0.7, 0.5, 0.9"
+, label=" 0.000439"];
+s13 -> s26[fontname="Helvetica", penwidth=5.85, arrowsize=2.93, color="0.7, 0.682, 0.9"
+, label=" 0.182"];
+s13 -> s18[fontname="Helvetica", penwidth=5.5, arrowsize=2.75, color="0.7, 0.503, 0.9"
+, label=" 0.00317"];
+s16 -> s13[fontname="Helvetica", penwidth=5.04, arrowsize=2.52, color="0.7, 0.5, 0.9"
+, label=" 1.52e-05"];
+s19 -> s13[fontname="Helvetica", penwidth=5.7, arrowsize=2.85, color="0.7, 0.531, 0.9"
+, label=" 0.0313"];
+s13 -> s32[fontname="Helvetica", penwidth=4.22, arrowsize=2.11, color="0.7, 0.5, 0.9"
+, label=" 1.31e-09"];
+s13 -> s1[fontname="Helvetica", penwidth=5.77, arrowsize=2.89, color="0.7, 0.573, 0.9"
+, label=" 0.0734"];
+s13 -> s15[fontname="Helvetica", penwidth=5.65, arrowsize=2.82, color="0.7, 0.517, 0.9"
+, label=" 0.0174"];
+s13 -> s28[fontname="Helvetica", penwidth=4.96, arrowsize=2.48, color="0.7, 0.5, 0.9"
+, label=" 6.21e-06"];
+s13 -> s21[fontname="Helvetica", penwidth=5.74, arrowsize=2.87, color="0.7, 0.549, 0.9"
+, label=" 0.049"];
+s27 -> s13[fontname="Helvetica", penwidth=4.79, arrowsize=2.39, color="0.7, 0.5, 0.9"
+, label=" 8.57e-07"];
+s17 -> s13[fontname="Helvetica", penwidth=5.3, arrowsize=2.65, color="0.7, 0.5, 0.9"
+, label=" 0.000305"];
+s65 -> s13[fontname="Helvetica", penwidth=3.2, arrowsize=1.6, color="0.7, 0.5, 0.9"
+, label=" 1.01e-14"];
+s14 -> s12[fontname="Helvetica", penwidth=4.85, arrowsize=2.43, color="0.7, 0.5, 0.9"
+, label=" 1.88e-06"];
+s18 -> s14[fontname="Helvetica", penwidth=4.05, arrowsize=2.03, color="0.7, 0.5, 0.9"
+, label=" 1.82e-10"];
+s14 -> s27[fontname="Helvetica", penwidth=4.82, arrowsize=2.41, color="0.7, 0.5, 0.9"
+, label=" 1.31e-06"];
+s17 -> s14[fontname="Helvetica", penwidth=3.25, arrowsize=1.63, color="0.7, 0.5, 0.9"
+, label=" 1.83e-14"];
+s37 -> s14[fontname="Helvetica", penwidth=2.73, arrowsize=1.37, color="0.7, 0.5, 0.9"
+, label=" 4.53e-17"];
+s65 -> s14[fontname="Helvetica", penwidth=3.58, arrowsize=1.79, color="0.7, 0.5, 0.9"
+, label=" 8.29e-13"];
+s14 -> s24[fontname="Helvetica", penwidth=4.5, arrowsize=2.25, color="0.7, 0.5, 0.9"
+, label=" 3.08e-08"];
+s12 -> s23[fontname="Helvetica", penwidth=4.58, arrowsize=2.29, color="0.7, 0.5, 0.9"
+, label=" 8.24e-08"];
+s12 -> s16[fontname="Helvetica", penwidth=4.34, arrowsize=2.17, color="0.7, 0.5, 0.9"
+, label=" 5.23e-09"];
+s12 -> s32[fontname="Helvetica", penwidth=4.22, arrowsize=2.11, color="0.7, 0.5, 0.9"
+, label=" 1.31e-09"];
+s11 -> s12[fontname="Helvetica", penwidth=4.61, arrowsize=2.3, color="0.7, 0.5, 0.9"
+, label=" 1.08e-07"];
+s12 -> s1[fontname="Helvetica", penwidth=4.62, arrowsize=2.31, color="0.7, 0.5, 0.9"
+, label=" 1.29e-07"];
+s12 -> s20[fontname="Helvetica", penwidth=4.84, arrowsize=2.42, color="0.7, 0.5, 0.9"
+, label=" 1.67e-06"];
+s15 -> s12[fontname="Helvetica", penwidth=3.29, arrowsize=1.65, color="0.7, 0.5, 0.9"
+, label=" 2.89e-14"];
+s12 -> s21[fontname="Helvetica", penwidth=4.8, arrowsize=2.4, color="0.7, 0.5, 0.9"
+, label=" 1.04e-06"];
+s26 -> s23[fontname="Helvetica", penwidth=5.6, arrowsize=2.8, color="0.7, 0.51, 0.9"
+, label=" 0.0103"];
+s23 -> s20[fontname="Helvetica", penwidth=5.88, arrowsize=2.94, color="0.7, 0.747, 0.9"
+, label=" 0.247"];
+s23 -> s25[fontname="Helvetica", penwidth=5.28, arrowsize=2.64, color="0.7, 0.5, 0.9"
+, label=" 0.000254"];
+s23 -> s29[fontname="Helvetica", penwidth=3.99, arrowsize=2, color="0.7, 0.5, 0.9"
+, label=" 9.13e-11"];
+s23 -> s21[fontname="Helvetica", penwidth=5.04, arrowsize=2.52, color="0.7, 0.5, 0.9"
+, label=" 1.65e-05"];
+s27 -> s23[fontname="Helvetica", penwidth=5.3, arrowsize=2.65, color="0.7, 0.5, 0.9"
+, label=" 0.000321"];
+s17 -> s23[fontname="Helvetica", penwidth=4.97, arrowsize=2.48, color="0.7, 0.5, 0.9"
+, label=" 6.86e-06"];
+s28 -> s26[fontname="Helvetica", penwidth=5.15, arrowsize=2.58, color="0.7, 0.5, 0.9"
+, label=" 5.76e-05"];
+s27 -> s26[fontname="Helvetica", penwidth=3.39, arrowsize=1.69, color="0.7, 0.5, 0.9"
+, label=" 8.65e-14"];
+s18 -> s16[fontname="Helvetica", penwidth=5.06, arrowsize=2.53, color="0.7, 0.5, 0.9"
+, label=" 2.01e-05"];
+s17 -> s18[fontname="Helvetica", penwidth=5.92, arrowsize=2.96, color="0.7, 0.895, 0.9"
+, label=" 0.395"];
+s19 -> s16[fontname="Helvetica", penwidth=4.91, arrowsize=2.46, color="0.7, 0.5, 0.9"
+, label=" 3.66e-06"];
+s32 -> s16[fontname="Helvetica", penwidth=4.92, arrowsize=2.46, color="0.7, 0.5, 0.9"
+, label=" 3.91e-06"];
+s16 -> s20[fontname="Helvetica", penwidth=5.04, arrowsize=2.52, color="0.7, 0.5, 0.9"
+, label=" 1.52e-05"];
+s16 -> s15[fontname="Helvetica", penwidth=5.68, arrowsize=2.84, color="0.7, 0.525, 0.9"
+, label=" 0.0249"];
+s17 -> s16[fontname="Helvetica", penwidth=5.65, arrowsize=2.83, color="0.7, 0.518, 0.9"
+, label=" 0.0183"];
+s19 -> s20[fontname="Helvetica", penwidth=5.44, arrowsize=2.72, color="0.7, 0.502, 0.9"
+, label=" 0.00151"];
+s19 -> s15[fontname="Helvetica", penwidth=5.38, arrowsize=2.69, color="0.7, 0.501, 0.9"
+, label=" 0.00078"];
+s19 -> s22[fontname="Helvetica", penwidth=5.7, arrowsize=2.85, color="0.7, 0.531, 0.9"
+, label=" 0.0314"];
+s27 -> s19[fontname="Helvetica", penwidth=5.44, arrowsize=2.72, color="0.7, 0.502, 0.9"
+, label=" 0.00159"];
+s17 -> s19[fontname="Helvetica", penwidth=5.49, arrowsize=2.75, color="0.7, 0.503, 0.9"
+, label=" 0.00285"];
+s32 -> s15[fontname="Helvetica", penwidth=5.12, arrowsize=2.56, color="0.7, 0.5, 0.9"
+, label=" 3.78e-05"];
+s17 -> s32[fontname="Helvetica", penwidth=3.77, arrowsize=1.88, color="0.7, 0.5, 0.9"
+, label=" 6.7e-12"];
+s11 -> s1[fontname="Helvetica", penwidth=5.21, arrowsize=2.6, color="0.7, 0.5, 0.9"
+, label=" 0.000111"];
+s11 -> s20[fontname="Helvetica", penwidth=5, arrowsize=2.5, color="0.7, 0.5, 0.9"
+, label=" 9.87e-06"];
+s11 -> s22[fontname="Helvetica", penwidth=2.11, arrowsize=1.05, color="0.7, 0.5, 0.9"
+, label=" 3.39e-20"];
+s11 -> s57[fontname="Helvetica", penwidth=3.46, arrowsize=1.73, color="0.7, 0.5, 0.9"
+, label=" 1.94e-13"];
+s11 -> s58[fontname="Helvetica", penwidth=3.49, arrowsize=1.74, color="0.7, 0.5, 0.9"
+, label=" 2.73e-13"];
+s20 -> s1[fontname="Helvetica", penwidth=5.77, arrowsize=2.89, color="0.7, 0.573, 0.9"
+, label=" 0.0735"];
+s15 -> s1[fontname="Helvetica", penwidth=5.76, arrowsize=2.88, color="0.7, 0.561, 0.9"
+, label=" 0.0606"];
+s21 -> s1[fontname="Helvetica", penwidth=4.43, arrowsize=2.21, color="0.7, 0.5, 0.9"
+, label=" 1.37e-08"];
+s44 -> s1[fontname="Helvetica", penwidth=5.47, arrowsize=2.74, color="0.7, 0.502, 0.9"
+, label=" 0.00236"];
+s57 -> s1[fontname="Helvetica", penwidth=3.16, arrowsize=1.58, color="0.7, 0.5, 0.9"
+, label=" 6.57e-15"];
+s58 -> s1[fontname="Helvetica", penwidth=3.44, arrowsize=1.72, color="0.7, 0.5, 0.9"
+, label=" 1.56e-13"];
+s20 -> s15[fontname="Helvetica", penwidth=5.65, arrowsize=2.82, color="0.7, 0.517, 0.9"
+, label=" 0.0174"];
+s20 -> s25[fontname="Helvetica", penwidth=5.45, arrowsize=2.72, color="0.7, 0.502, 0.9"
+, label=" 0.00168"];
+s20 -> s22[fontname="Helvetica", penwidth=6, arrowsize=3, color="0.7, 1.5, 0.9"
+, label=" 1"];
+s20 -> s29[fontname="Helvetica", penwidth=4.54, arrowsize=2.27, color="0.7, 0.5, 0.9"
+, label=" 4.94e-08"];
+s20 -> s21[fontname="Helvetica", penwidth=4.8, arrowsize=2.4, color="0.7, 0.5, 0.9"
+, label=" 9.62e-07"];
+s20 -> s31[fontname="Helvetica", penwidth=4.19, arrowsize=2.09, color="0.7, 0.5, 0.9"
+, label=" 8.71e-10"];
+s17 -> s20[fontname="Helvetica", penwidth=4.97, arrowsize=2.48, color="0.7, 0.5, 0.9"
+, label=" 6.86e-06"];
+s15 -> s21[fontname="Helvetica", penwidth=3.51, arrowsize=1.76, color="0.7, 0.5, 0.9"
+, label=" 3.75e-13"];
+s44 -> s15[fontname="Helvetica", penwidth=3.34, arrowsize=1.67, color="0.7, 0.5, 0.9"
+, label=" 5.08e-14"];
+s25 -> s22[fontname="Helvetica", penwidth=5.47, arrowsize=2.74, color="0.7, 0.502, 0.9"
+, label=" 0.00234"];
+s29 -> s25[fontname="Helvetica", penwidth=2.23, arrowsize=1.12, color="0.7, 0.5, 0.9"
+, label=" 1.49e-19"];
+s30 -> s25[fontname="Helvetica", penwidth=3.86, arrowsize=1.93, color="0.7, 0.5, 0.9"
+, label=" 1.97e-11"];
+s29 -> s22[fontname="Helvetica", penwidth=5.63, arrowsize=2.82, color="0.7, 0.514, 0.9"
+, label=" 0.0143"];
+s22 -> s21[fontname="Helvetica", penwidth=5.74, arrowsize=2.87, color="0.7, 0.549, 0.9"
+, label=" 0.049"];
+s31 -> s22[fontname="Helvetica", penwidth=4.92, arrowsize=2.46, color="0.7, 0.5, 0.9"
+, label=" 3.99e-06"];
+s22 -> s30[fontname="Helvetica", penwidth=5.41, arrowsize=2.71, color="0.7, 0.501, 0.9"
+, label=" 0.00118"];
+s28 -> s27[fontname="Helvetica", penwidth=5.08, arrowsize=2.54, color="0.7, 0.5, 0.9"
+, label=" 2.46e-05"];
+s57 -> s21[fontname="Helvetica", penwidth=2.74, arrowsize=1.37, color="0.7, 0.5, 0.9"
+, label=" 4.97e-17"];
+s27 -> s17[fontname="Helvetica", penwidth=4.76, arrowsize=2.38, color="0.7, 0.5, 0.9"
+, label=" 6.13e-07"];
+s30 -> s31[fontname="Helvetica", penwidth=4.91, arrowsize=2.45, color="0.7, 0.5, 0.9"
+, label=" 3.42e-06"];
+s44 -> s45[fontname="Helvetica", penwidth=3.78, arrowsize=1.89, color="0.7, 0.5, 0.9"
+, label=" 8.15e-12"];
+s58 -> s57[fontname="Helvetica", penwidth=3.36, arrowsize=1.68, color="0.7, 0.5, 0.9"
+, label=" 6.17e-14"];
+s1 [ fontname="Helvetica", label="N2"];
+s11 [ fontname="Helvetica", label="N"];
+s12 [ fontname="Helvetica", label="NH"];
+s13 [ fontname="Helvetica", label="NH2"];
+s14 [ fontname="Helvetica", label="NH3"];
+s15 [ fontname="Helvetica", label="NNH"];
+s16 [ fontname="Helvetica", label="tHNNH"];
+s17 [ fontname="Helvetica", label="N2H3"];
+s18 [ fontname="Helvetica", label="N2H4"];
+s19 [ fontname="Helvetica", label="H2NN"];
+s20 [ fontname="Helvetica", label="NO"];
+s21 [ fontname="Helvetica", label="N2O"];
+s22 [ fontname="Helvetica", label="NO2"];
+s23 [ fontname="Helvetica", label="HNO"];
+s24 [ fontname="Helvetica", label="HON"];
+s25 [ fontname="Helvetica", label="HONO"];
+s26 [ fontname="Helvetica", label="H2NO"];
+s27 [ fontname="Helvetica", label="HNOH"];
+s28 [ fontname="Helvetica", label="NH2OH"];
+s29 [ fontname="Helvetica", label="HNO2"];
+s30 [ fontname="Helvetica", label="HONO2"];
+s31 [ fontname="Helvetica", label="NO3"];
+s32 [ fontname="Helvetica", label="cHNNH"];
+s37 [ fontname="Helvetica", label="NH3(v2)"];
+s44 [ fontname="Helvetica", label="N2(v1)"];
+s45 [ fontname="Helvetica", label="N2(v2)"];
+s57 [ fontname="Helvetica", label="N2(A)"];
+s58 [ fontname="Helvetica", label="N2(B)"];
+s65 [ fontname="Helvetica", label="NH4^+"];
+ label = "Scale = 0.00011\l Reaction path analysis for element: N";
+ fontname = "Helvetica";
+}
