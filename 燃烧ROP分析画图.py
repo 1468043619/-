@@ -7,7 +7,7 @@ import re
 # ======================
 # 路径设置
 # ======================
-BASE_DIR = r"C:\Users\14680\Desktop\article prepare\program\新建文件夹"
+BASE_DIR = r"C:\Users\14680\Desktop\article prepare\program\不同当量比"
 CSV_FILE = os.path.join(BASE_DIR, "all_rop_data.csv")
 
 # ======================
@@ -50,21 +50,32 @@ df_sorted = df.sort_values("sort_key", ascending=True)
 # Condition 排序
 condition_order = sorted(df_sorted["Condition"].unique())
 
-# ======================
-# 全局字体与风格设置
-# ======================
-plt.rcParams["font.family"] = "Times New Roman"
-plt.rcParams["mathtext.fontset"] = "stix"
-plt.rcParams["axes.linewidth"] = 2  # 建议 2-3，5 可能过粗
-plt.rcParams["figure.dpi"] = 300
 
-sns.set_style("white")
-sns.set_context("talk", font_scale=0.9)
+# ======================
+# 终极字体统一设置
+# ======================
+plt.rcParams["font.family"] = "serif"
+plt.rcParams["font.serif"] = ["Times New Roman"]
 
+# 关键：这两行强制 LaTeX 渲染器使用和正文完全一样的字体文件
+plt.rcParams["mathtext.fontset"] = "custom"
+plt.rcParams["mathtext.rm"] = "Times New Roman"
+plt.rcParams["mathtext.it"] = "Times New Roman:italic"
+plt.rcParams["mathtext.bf"] = "Times New Roman:bold"
+
+# 解决负号显示为方块的问题
+plt.rcParams["axes.unicode_minus"] = False
+
+# 建议不要在绘图函数里再次调用 sns.set_context，
+# 因为它有时会重置 rcParams。直接用 plt 调整。
+plt.rcParams["font.size"] = 32
+plt.rcParams["axes.labelsize"] = 30
+plt.rcParams["xtick.labelsize"] = 32
+plt.rcParams["ytick.labelsize"] = 32
 # ======================
 # 创建画布
 # ======================
-fig = plt.figure(figsize=(16, 10))
+fig = plt.figure(figsize=(20, 10))
 
 # ======================
 # 绘制横向柱状图
@@ -86,10 +97,10 @@ ax = sns.barplot(
 plt.axvline(0, color="black", lw=1.5)
 
 # 坐标轴标签
-plt.xlabel("Integrated ROP (mol/m³·s)", fontsize=22, fontweight="bold")
+plt.xlabel("Integrated ROP (mol/m³·s)", fontsize=30, fontweight="bold")
 plt.ylabel("")
-plt.xticks(fontsize=20)
-plt.yticks(fontsize=20)
+plt.xticks(fontsize=32)
+plt.yticks(fontsize=32)
 
 # ======================
 # 图例格式化与位置控制
@@ -112,9 +123,7 @@ new_labels = [format_legend_label(label) for label in labels]
 legend = plt.legend(
     handles,
     new_labels,
-    title=r"$\mathbf{Condition}$",
-    fontsize=18,
-    title_fontsize=20,
+    fontsize=32,
     frameon=False,
     loc="upper left",
     bbox_to_anchor=(0.68, 1),

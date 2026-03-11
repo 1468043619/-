@@ -32,7 +32,7 @@ plt.rcParams['figure.constrained_layout.use'] = True
 # ======================
 # 全局路径与文件设置
 # ======================
-BASE_DIR = r"C:\Users\14680\Desktop\article prepare\program\不同掺氢比2"
+BASE_DIR = r"C:\Users\14680\Desktop\article prepare\program\新建文件夹"
 MECH_FILE = r"C:\Users\14680\Desktop\article prepare\program\yamlfile\han-NH3H2\hno_new_mod.yaml"
 INPUT_FILENAME = "finalOutputFile.csv"
 
@@ -179,7 +179,7 @@ def run_simulation(folder_path, global_result):
 
     run_path_analysis(folder_path, gas, flame, 'N', 'NO_path')
     run_path_analysis(folder_path, gas, flame, 'O', 'OH_path')
-    run_rop_analysis(folder_path, gas, flame, 'OH', global_result, os.path.basename(folder_path))
+    run_rop_analysis(folder_path, gas, flame, 'HNO', global_result, os.path.basename(folder_path))
 
 
 # ==================================================
@@ -312,3 +312,35 @@ if __name__ == "__main__":
         plt.show()
 
         logging.info("📊 跨工况 ROP 对比图生成完成！")
+
+if global_ROP_result:
+    # 1. 构造扁平化数据列表
+    all_data = []
+    for rxn, vals in global_ROP_result.items():
+        for cond, rop_val in vals:
+            all_data.append({
+                "Reaction": rxn,
+                "Condition": cond,
+                "ROP_Integral": rop_val,
+                # 也可以在这里加上绝对值，方便后续筛选主要反应
+                "Abs_ROP": abs(rop_val)
+            })
+
+    # 2. 转换为 DataFrame
+    df_save = pd.DataFrame(all_data)
+
+    # 3. 排序（可选）：按反应强度从大到小排列
+    df_save = df_save.sort_values(by="Abs_ROP", ascending=False)
+
+    # 4. 保存为 CSV
+    # 使用 utf-8-sig 编码是为了确保 Excel 打开时中文和特殊符号（如希腊字母）不乱码
+    save_path = os.path.join(BASE_DIR, "detailed_rop_analysis.csv")
+    df_save.to_csv(save_path, index=False, encoding='utf-8-sig')
+
+    logging.info(f"💾 ROP 数据已成功保存至: {save_path}")
+
+    # 5. 展示前几行预览
+    print("\n--- ROP 数据保存预览 ---")
+    print(df_save.head(10))
+else:
+    logging.warning("未发现 ROP 数据，无法保存文件。")

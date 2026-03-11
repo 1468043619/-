@@ -1,0 +1,32 @@
+2026-03-11 16:28:57,142 - INFO - 开始处理: C:\Users\14680\Desktop\article prepare\program\不同压力\0.2
+2026-03-11 16:28:57,236 - INFO - 入口温度: 901.85 K
+2026-03-11 16:59:27,596 - INFO - 完成: 0.2 | O2=0.047% | NOx(wet)=5266.461 ppm | NOx@15%O2=1508.099 ppm
+2026-03-11 16:59:27,598 - INFO - 开始处理: C:\Users\14680\Desktop\article prepare\program\不同压力\0.3
+2026-03-11 16:59:27,643 - INFO - 入口温度: 617.07 K
+2026-03-11 18:20:47,940 - INFO - 完成: 0.3 | O2=0.049% | NOx(wet)=3252.951 ppm | NOx@15%O2=931.584 ppm
+2026-03-11 18:20:47,948 - INFO - 开始处理: C:\Users\14680\Desktop\article prepare\program\不同压力\0.4
+2026-03-11 18:20:47,996 - INFO - 入口温度: 510.94 K
+2026-03-11 18:20:52,170 - INFO - 完成: 0.4 | O2=0.045% | NOx(wet)=12556.656 ppm | NOx@15%O2=3595.404 ppm
+2026-03-11 18:20:52,173 - INFO - 开始处理: C:\Users\14680\Desktop\article prepare\program\不同压力\0.5
+2026-03-11 18:20:52,206 - INFO - 入口温度: 455.65 K
+2026-03-11 18:20:55,970 - INFO - 完成: 0.5 | O2=0.046% | NOx(wet)=11294.959 ppm | NOx@15%O2=3234.253 ppm
+2026-03-11 18:20:55,972 - INFO - 开始处理: C:\Users\14680\Desktop\article prepare\program\不同压力\0.6
+2026-03-11 18:20:56,005 - INFO - 入口温度: 422.09 K
+2026-03-11 18:21:00,379 - INFO - 完成: 0.6 | O2=0.047% | NOx(wet)=10552.524 ppm | NOx@15%O2=3021.708 ppm
+2026-03-11 18:21:00,382 - INFO - 开始处理: C:\Users\14680\Desktop\article prepare\program\不同压力\0.7
+2026-03-11 18:21:00,414 - INFO - 入口温度: 399.75 K
+2026-03-11 18:21:08,588 - INFO - 完成: 0.7 | O2=0.047% | NOx(wet)=10042.561 ppm | NOx@15%O2=2875.727 ppm
+2026-03-11 18:21:08,591 - INFO - 开始处理: C:\Users\14680\Desktop\article prepare\program\不同压力\0.8
+2026-03-11 18:21:08,623 - INFO - 入口温度: 383.88 K
+2026-03-11 18:21:13,662 - INFO - 完成: 0.8 | O2=0.047% | NOx(wet)=9726.369 ppm | NOx@15%O2=2785.181 ppm
+2026-03-11 18:21:13,665 - INFO - 开始处理: C:\Users\14680\Desktop\article prepare\program\不同压力\0.9
+2026-03-11 18:21:13,699 - INFO - 入口温度: 371.99 K
+2026-03-11 18:21:20,329 - INFO - 完成: 0.9 | O2=0.047% | NOx(wet)=9437.654 ppm | NOx@15%O2=2702.544 ppm
+2026-03-11 18:21:20,332 - INFO - 开始处理: C:\Users\14680\Desktop\article prepare\program\不同压力\1.0
+2026-03-11 18:21:20,364 - INFO - 入口温度: 362.77 K
+2026-03-11 18:21:25,067 - INFO - 完成: 1.0 | O2=0.047% | NOx(wet)=9265.823 ppm | NOx@15%O2=2653.333 ppm
+2026-03-11 18:21:25,088 - INFO - NOx 汇总表已保存: C:\Users\14680\Desktop\article prepare\program\不同压力\NOx_summary.csv
+2026-03-11 18:21:25,147 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-03-11 18:21:25,150 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-03-11 18:21:25,771 - INFO - NOx 图已保存: C:\Users\14680\Desktop\article prepare\program\不同压力\NOx_at_15pct_O2.png
+2026-03-11 18:21:25,771 - INFO - 全部完成
